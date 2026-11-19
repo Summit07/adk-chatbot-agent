@@ -1,0 +1,74 @@
+{
+    "ffbaa260-987d-4b8c-bfaf-65e0856f41c7": {
+        "id": "ffbaa260-987d-4b8c-bfaf-65e0856f41c7",
+        "username": "admin",
+        "password": "$2b$12$QlIJjNeBiKvT2wVHHkT0jukM2L.rqhmHcBFOFM/QbzzaYbM0pEo1.",
+        "role": "c-suite",
+        "logged_in": false,
+        "created_at": "2026-11-19T12:41:09.684332"
+    },
+    "baee63d0-47af-40e0-b21c-c464147e810a": {
+        "id": "baee63d0-47af-40e0-b21c-c464147e810a",
+        "username": "finance_user",
+        "password": "$2b$12$QlIJjNeBiKvT2wVHHkT0jukM2L.rqhmHcBFOFM/QbzzaYbM0pEo1.",
+        "role": "finance",
+        "logged_in": false,
+        "created_at": "2026-11-19T12:41:09.684332"
+    },
+    "c9e8291a-a448-4949-a035-42e76a96d55e": {
+        "id": "c9e8291a-a448-4949-a035-42e76a96d55e",
+        "username": "hr_user",
+        "password": "$2b$12$QlIJjNeBiKvT2wVHHkT0jukM2L.rqhmHcBFOFM/QbzzaYbM0pEo1.",
+        "role": "hr",
+        "logged_in": false,
+        "created_at": "2026-11-19T12:41:09.684332"
+    },
+    "86392260-3cfb-454c-9e57-fbed2a2d4f5f": {
+        "id": "86392260-3cfb-454c-9e57-fbed2a2d4f5f",
+        "username": "eng_user",
+        "password": "$2b$12$QlIJjNeBiKvT2wVHHkT0jukM2L.rqhmHcBFOFM/QbzzaYbM0pEo1.",
+        "role": "engineering",
+        "logged_in": true,
+        "created_at": "2026-11-19T12:41:09.684332"
+    },
+    "a6a7e268-0095-404a-a581-d932f5a1303d": {
+        "id": "a6a7e268-0095-404a-a581-d932f5a1303d",
+        "username": "mkt_user",
+        "password": "$2b$12$QlIJjNeBiKvT2wVHHkT0jukM2L.rqhmHcBFOFM/QbzzaYbM0pEo1.",
+        "role": "marketing",
+        "logged_in": false,
+        "created_at": "2026-11-19T12:41:09.684332"
+    },
+    "71fb60b3-f4d7-48bd-b507-9481e0fc2fd2": {
+        "id": "71fb60b3-f4d7-48bd-b507-9481e0fc2fd2",
+        "username": "emp_user",
+        "password": "$2b$12$QlIJjNeBiKvT2wVHHkT0jukM2L.rqhmHcBFOFM/QbzzaYbM0pEo1.",
+        "role": "employee",
+        "logged_in": false,
+        "created_at": "2026-11-19T12:41:09.684332"
+    },
+    "61f883d0-c7de-4059-a04f-080694c0b358": {
+        "id": "61f883d0-c7de-4059-a04f-080694c0b358",
+        "username": "test_fin_user",
+        "password": "$2b$12$AxVU2BE2bxLeoDIImnC1ZO0OuFZoiLLzhrirBq7xH7S2jcE/.UE.a",
+        "role": "finance",
+        "logged_in": false,
+        "created_at": "2026-11-19T12:43:20.073943"
+    },
+    "df7ff67c-bcee-4748-8921-4c994f367570": {
+        "id": "df7ff67c-bcee-4748-8921-4c994f367570",
+        "username": "test_user_postgres",
+        "password": "$2b$12$5jxKwaXvxVmQUbafUpM1kOIBdhljq8P/kpfN0kehK4cLKDu78Yhsy",
+        "role": "finance",
+        "logged_in": false,
+        "created_at": "2026-11-19T15:40:25.494361"
+    },
+    "ea8e5ff0-1424-492c-a251-e7680116bbe3": {
+        "id": "ea8e5ff0-1424-492c-a251-e7680116bbe3",
+        "username": "test_analyst_2026",
+        "password": "$2b$12$0KyQEHaDmv0NIaBi4vDvWO32L5fQLr9wWf7255LWLQTjSGOc0NY6K",
+        "role": "finance",
+        "logged_in": false,
+        "created_at": "2026-11-19T16:30:06.955178"
+    }
+}

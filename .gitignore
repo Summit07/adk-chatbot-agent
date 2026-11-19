@@ -1,0 +1,123 @@
+# ========================================================
+# 🙈 Git Ignore Configuration - Google ADK Enterprise Monorepo
+# ========================================================
+
+# --------------------------------------------------------
+# 🐍 Python & Virtual Environments
+# --------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Testing & Coverage
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# --------------------------------------------------------
+# 📦 Node.js & Next.js Frontend
+# --------------------------------------------------------
+frontend/node_modules/
+node_modules/
+frontend/.next/
+.next/
+frontend/out/
+out/
+frontend/build/
+frontend/.turbo/
+.turbo/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Next.js bundle analysis
+.next/analyze/
+
+# TypeScript declarations
+*.tsbuildinfo
+next-env.d.ts
+
+# --------------------------------------------------------
+# 🔐 Environment Variables & Secrets
+# --------------------------------------------------------
+.env
+.env*.local
+.env.development
+.env.production
+.env.test
+*.env
+!.env.example
+!*/.env.example
+
+# --------------------------------------------------------
+# 🗄️ Vector Database Cache & Runtime Databases
+# --------------------------------------------------------
+*.sqlite3-journal
+*.sqlite3-shm
+*.sqlite3-wal
+*.tmp
+*.log
+
+# --------------------------------------------------------
+# 💻 Operating System & IDE Files
+# --------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# IDEs & Editors
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~

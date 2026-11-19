@@ -1,0 +1,842 @@
+[
+  {
+    "page_content": "# FinSolve Technologies Engineering Document\n\n## 1. Introduction\n\n### 1.1 Company Overview\nFinSolve Technologies is a leading FinTech company headquartered in Bangalore, India, with operations across North America, Europe, and Asia-Pacific. Founded in 2018, FinSolve provides innovative financial solutions, including digital banking, payment processing, wealth management, and enterprise financial analytics, serving over 2 million individual users and 10,000 businesses globally.",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "n individual users and 10,000 businesses globally. ### 1.2 Purpose\nThis engineering document outlines the technical architecture, development processes, and operational guidelines for FinSolve's product ecosystem. It serves as a comprehensive guide for engineering teams, stakeholders, and partners to ensure alignment with FinSolve's mission: \"To empower financial freedom through secure, scalable, and innovative technology solutions.\"\n\n### 1.3 Scope\nThis document covers:",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 1
+    }
+  },
+  {
+    "page_content": "y solutions.\"\n\n### 1.3 Scope\nThis document covers: * System architecture and infrastructure\n* Software development lifecycle (SDLC)\n* Technology stack\n* Security and compliance frameworks\n* Testing and quality assurance methodologies\n* Deployment and DevOps practices\n* Monitoring and maintenance protocols\n* Future technology roadmap\n\n### 1.4 Document Control",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 2
+    }
+  },
+  {
+    "page_content": "uture technology roadmap\n\n### 1.4 Document Control | Version | Date | Author | Changes |\n|---------|------|--------|---------|\n| 1.0 | 2025-05-01 | Engineering Team | Initial version |\n| 1.1 | 2025-05-14 | Tech Architecture Council | Updated diagrams and monitoring section |\n\n## 2. System Architecture",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 3
+    }
+  },
+  {
+    "page_content": "nd monitoring section |\n\n## 2. System Architecture ### 2.1 Overview\nFinSolve's architecture is a microservices-based, cloud-native system designed for scalability, resilience, and security. It leverages a modular design to support rapid feature development and seamless integration with third-party financial systems (e.g., payment gateways, credit bureaus, regulatory reporting systems).\n\n### 2.2 High-Level Architecture\n```\n[Client Apps]\n  \u251c\u2500\u2500 Mobile Apps (iOS, Android)\n  \u251c\u2500\u2500 Web App (React)\n  \u2514\u2500\u2500 APIs (REST, GraphQL)",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 4
+    }
+  },
+  {
+    "page_content": ")\n  \u251c\u2500\u2500 Web App (React)\n  \u2514\u2500\u2500 APIs (REST, GraphQL) [API Gateway]\n  \u2514\u2500\u2500 AWS API Gateway (Routing, Authentication, Rate Limiting)\n\n[Microservices Layer]\n  \u251c\u2500\u2500 Authentication Service (OAuth 2.0, JWT)\n  \u251c\u2500\u2500 Payment Processing Service\n  \u251c\u2500\u2500 Wealth Management Service\n  \u251c\u2500\u2500 Analytics Service\n  \u2514\u2500\u2500 Notification Service\n\n[Data Layer]\n  \u251c\u2500\u2500 PostgreSQL (Transactional Data)\n  \u251c\u2500\u2500 MongoDB (User Profiles, Metadata)\n  \u251c\u2500\u2500 Redis (Caching, Session Management)\n  \u2514\u2500\u2500 Amazon S3 (Documents, Backups)",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 5
+    }
+  },
+  {
+    "page_content": "n Management)\n  \u2514\u2500\u2500 Amazon S3 (Documents, Backups) [Infrastructure]\n  \u251c\u2500\u2500 AWS (EC2, ECS, Lambda)\n  \u251c\u2500\u2500 Kubernetes (Orchestration)\n  \u2514\u2500\u2500 Cloudflare (CDN, DDoS Protection)\n```\n\n### 2.3 Key Components",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 6
+    }
+  },
+  {
+    "page_content": "(CDN, DDoS Protection)\n```\n\n### 2.3 Key Components #### 2.3.1 Client Applications\n* **Mobile Apps**: Native mobile applications developed using Swift (iOS) and Kotlin (Android), providing a seamless user experience with biometric authentication, push notifications, and offline capabilities.\n* **Web Application**: A responsive Single Page Application (SPA) built with React, Redux, and Tailwind CSS, optimized for various screen sizes and compliant with WCAG 2.1 accessibility standards.",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 7
+    }
+  },
+  {
+    "page_content": "d compliant with WCAG 2.1 accessibility standards. d compliant with WCAG 2.1 accessibility standards. * **API Interfaces**: RESTful and GraphQL APIs enabling third-party integrations, partner systems, and future expansions.",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 8
+    }
+  },
+  {
+    "page_content": "egrations, partner systems, and future expansions. #### 2.3.2 API Gateway\n* Centralized entry point for all client requests\n* Implements authentication, authorization, and rate limiting\n* Provides API versioning and documentation via Swagger/OpenAPI\n* Handles request logging and basic analytics\n* AWS API Gateway with custom Lambda authorizers for sophisticated permission models",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 9
+    }
+  },
+  {
+    "page_content": "da authorizers for sophisticated permission models #### 2.3.3 Microservices\n* **Authentication Service**: Manages user identity, authentication (OAuth 2.0), and authorization using JWT tokens. Supports multi-factor authentication and Single Sign-On (SSO).\n* **Payment Processing Service**: Handles domestic and international payment transactions, recurring payments, and reconciliation with multiple payment gateways.\n* **Wealth Management Service**: Provides portfolio management, investment recommendations, and financial goal tracking.",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 10
+    }
+  },
+  {
+    "page_content": "ment recommendations, and financial goal tracking. ment recommendations, and financial goal tracking. * **Analytics Service**: Processes user financial data to deliver insights, spending patterns, and budgeting recommendations.\n* **Notification Service**: Manages push notifications, emails, and SMS alerts based on user preferences and system events.",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 11
+    }
+  },
+  {
+    "page_content": "lerts based on user preferences and system events. #### 2.3.4 Data Layer\n* **PostgreSQL**: Primary relational database for transactional data requiring ACID compliance.\n* **MongoDB**: NoSQL database storing user profiles, preferences, and semi-structured data.\n* **Redis**: In-memory data store for caching, session management, and pub/sub messaging between services.\n* **Amazon S3**: Object storage for documents, statements, user uploads, and encrypted backups.",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 12
+    }
+  },
+  {
+    "page_content": ", statements, user uploads, and encrypted backups. #### 2.3.5 Infrastructure\n* **AWS**: Primary cloud provider utilizing EC2, ECS, Lambda, RDS, S3, CloudFront, and other managed services.\n* **Kubernetes**: Container orchestration platform managing microservices deployment, scaling, and failover.\n* **Cloudflare**: Content Delivery Network (CDN) and security layer providing DDoS protection, Web Application Firewall (WAF), and edge caching.\n\n### 2.4 Scalability Architecture",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 13
+    }
+  },
+  {
+    "page_content": "nd edge caching.\n\n### 2.4 Scalability Architecture #### 2.4.1 Horizontal Scaling\n* Kubernetes Horizontal Pod Autoscaler (HPA) automatically scales services based on CPU/memory metrics and custom metrics (e.g., queue length).\n* Auto-scaling groups for EC2 instances in the underlying infrastructure.\n* Microservices designed to be stateless, enabling seamless scaling.",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 14
+    }
+  },
+  {
+    "page_content": "signed to be stateless, enabling seamless scaling. #### 2.4.2 Database Scalability\n* PostgreSQL uses range-based sharding for high-volume transactional tables.\n* Read replicas for analytics and reporting workloads.\n* MongoDB sharding for user data distribution across multiple clusters.\n* Database connection pooling via PgBouncer to optimize connection management.",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 15
+    }
+  },
+  {
+    "page_content": "g via PgBouncer to optimize connection management. #### 2.4.3 Caching Strategy\n* Multi-level caching architecture:\n  * Application-level caching with Redis\n  * API Gateway response caching\n  * CDN caching for static assets\n  * Database query result caching\n* Cache invalidation using event-based triggers and time-to-live (TTL) policies.\n\n### 2.5 Resilience and Fault Tolerance",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 16
+    }
+  },
+  {
+    "page_content": "policies.\n\n### 2.5 Resilience and Fault Tolerance #### 2.5.1 High Availability\n* Multi-Availability Zone (AZ) deployments in AWS regions.\n* Active-active configurations for critical services.\n* Database replication with automated failover capabilities.\n* Global load balancing for geographic redundancy.\n\n#### 2.5.2 Circuit Breakers\n* Implemented using Istio service mesh to prevent cascading failures.\n* Configurable thresholds for error rates and latency.\n* Fallback mechanisms for degraded service modes.",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 17
+    }
+  },
+  {
+    "page_content": "* Fallback mechanisms for degraded service modes. #### 2.5.3 Disaster Recovery\n* Regular backups to Amazon S3 with versioning enabled.\n* Cross-region replication for critical data.\n* Recovery Time Objective (RTO) of 4 hours.\n* Recovery Point Objective (RPO) of 15 minutes.\n* Quarterly disaster recovery drills and documentation.",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 18
+    }
+  },
+  {
+    "page_content": "rterly disaster recovery drills and documentation. #### 2.5.4 Data Consistency\n* Event sourcing patterns for critical financial transactions.\n* Saga pattern for distributed transactions across microservices.\n* Eventual consistency with compensation transactions where appropriate.\n\n## 3. Technology Stack\n\n### 3.1 Comprehensive Technology Matrix",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 19
+    }
+  },
+  {
+    "page_content": "ogy Stack\n\n### 3.1 Comprehensive Technology Matrix | Layer | Primary Technologies | Supporting Technologies | Testing Tools |\n|-------|----------------------|-------------------------|--------------|\n| Frontend | React 18, Redux Toolkit, Tailwind CSS | TypeScript, React Query, D3.js | Jest, React Testing Library, Cypress |\n| Mobile | Swift 5.5 (iOS), Kotlin 1.6 (Android) | SwiftUI, Jetpack Compose | XCTest, Espresso, Appium |\n| Backend | Node.js 18 LTS, Python 3.11 (FastAPI), Go 1.19 | Express.js, Pydantic, Gin | Jest, Pytest, Go test |",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 20
+    }
+  },
+  {
+    "page_content": "xpress.js, Pydantic, Gin | Jest, Pytest, Go test | xpress.js, Pydantic, Gin | Jest, Pytest, Go test | | APIs | REST, GraphQL, gRPC | OpenAPI, Apollo Server, Protocol Buffers | Postman, GraphQL Playground |\n| Database | PostgreSQL 15, MongoDB 6.0, Redis 7.0 | TimescaleDB, Mongoose, Jedis | TestContainers, MongoDB Memory Server |\n| Infrastructure | AWS, Kubernetes 1.25+ | Terraform, Helm, Kustomize | InSpec, Terratest |\n| CI/CD | Jenkins, GitHub Actions, ArgoCD | SonarQube, Nexus, Harbor | JUnit, pytest |",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 21
+    }
+  },
+  {
+    "page_content": "rgoCD | SonarQube, Nexus, Harbor | JUnit, pytest | rgoCD | SonarQube, Nexus, Harbor | JUnit, pytest | | Monitoring | Prometheus, Grafana, ELK Stack | Jaeger, Kiali, Fluentd | Synthetic monitoring, Chaos Monkey |\n| Security | OAuth 2.0, JWT, AWS WAF, Cloudflare | Vault, CertManager, OPA | OWASP ZAP, Snyk |",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 22
+    }
+  },
+  {
+    "page_content": "lare | Vault, CertManager, OPA | OWASP ZAP, Snyk | ### 3.2 Technology Selection Criteria\n* **Performance**: Technologies that deliver sub-200ms response times for critical paths.\n* **Scalability**: Ability to handle projected growth (10x in 3 years).\n* **Maturity**: Preference for well-established technologies with active communities.\n* **Security**: Strong security models and regular security updates.\n* **Developer Experience**: Tools that enhance productivity and reduce bugs.",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 23
+    }
+  },
+  {
+    "page_content": ": Tools that enhance productivity and reduce bugs. : Tools that enhance productivity and reduce bugs. * **Cost Efficiency**: Balance between performance and operational costs.",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 24
+    }
+  },
+  {
+    "page_content": "Balance between performance and operational costs. ### 3.3 Version Control and Management\n* All dependencies are locked to specific versions.\n* Dependency upgrade schedule: Security patches (immediate), Minor versions (monthly), Major versions (quarterly).\n* Automated vulnerability scanning of dependencies using Snyk and Dependabot.\n\n## 4. Software Development Lifecycle (SDLC)\n\n### 4.1 Agile Methodology\nFinSolve follows a Scrum-based Agile process with 2-week sprints:",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 25
+    }
+  },
+  {
+    "page_content": "s a Scrum-based Agile process with 2-week sprints: #### 4.1.1 Scrum Ceremonies\n* **Sprint Planning**: Product owners and engineering leads define sprint goals and prioritize tasks (4 hours).\n* **Daily Standups**: 15-minute meetings to track progress and address blockers.\n* **Sprint Review**: Demo of completed features to stakeholders (2 hours).\n* **Sprint Retrospective**: Team discusses improvements for the next sprint (1.5 hours).",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 26
+    }
+  },
+  {
+    "page_content": "sses improvements for the next sprint (1.5 hours). #### 4.1.2 Roles and Responsibilities\n* **Product Owner**: Maintains product backlog, sets priorities, accepts stories.\n* **Scrum Master**: Facilitates ceremonies, removes impediments, coaches team.\n* **Development Team**: Self-organizes to deliver sprint commitments.\n* **Technical Lead**: Ensures technical excellence and architectural consistency.\n\n### 4.2 Development Workflow",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 27
+    }
+  },
+  {
+    "page_content": "ectural consistency.\n\n### 4.2 Development Workflow #### 4.2.1 Requirements Engineering\n* Product managers create user stories in Jira following the format: \"As a [user role], I want [feature] so that [benefit].\"\n* Acceptance criteria defined using Gherkin syntax (Given-When-Then).\n* Engineering leads validate technical feasibility and estimate complexity using story points (Fibonacci sequence).\n* Definition of Ready (DoR) checklist ensures stories are fully specified before development.",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 28
+    }
+  },
+  {
+    "page_content": "es stories are fully specified before development. #### 4.2.2 Design Phase\n* Architects create technical designs using UML diagrams and C4 model documentation.\n* API specifications defined using OpenAPI/Swagger with clear request/response examples.\n* UI/UX designs created in Figma with component-based architecture.\n* Design reviews conducted with senior engineers and stakeholders.",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 29
+    }
+  },
+  {
+    "page_content": "conducted with senior engineers and stakeholders. #### 4.2.3 Coding Standards\n* Language-specific style guides enforced via linters:\n  * JavaScript/TypeScript: ESLint with Airbnb configuration\n  * Python: Black formatter and Flake8\n  * Go: gofmt and golint\n  * SQL: pgFormatter\n* Documentation requirements:\n  * Public APIs must have complete documentation\n  * Complex algorithms require explanatory comments\n  * README.md files for all microservices",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 30
+    }
+  },
+  {
+    "page_content": "comments\n  * README.md files for all microservices #### 4.2.4 Code Review Process\n* Pull requests require at least two approvals:\n  * One from a peer engineer\n  * One from a senior engineer or technical lead\n* Automated checks must pass before code review:\n  * Linting and style validation\n  * Unit test coverage (minimum 85%)\n  * No security vulnerabilities (via Snyk)\n* Review guidelines focus on:\n  * Correctness\n  * Performance\n  * Security\n  * Maintainability\n  * Test coverage",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 31
+    }
+  },
+  {
+    "page_content": "* Security\n  * Maintainability\n  * Test coverage #### 4.2.5 Testing Process\n* Automated tests run in the following sequence:\n  * Unit tests\n  * Integration tests\n  * End-to-end tests\n  * Performance tests\n* Test environments:\n  * Development (automated deployment of feature branches)\n  * Staging (production-like for QA testing)\n  * Pre-production (exact replica of production)",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 32
+    }
+  },
+  {
+    "page_content": ")\n  * Pre-production (exact replica of production) #### 4.2.6 Deployment Pipeline\n* Continuous integration via Jenkins or GitHub Actions:\n  * Build and package\n  * Run tests\n  * Static code analysis\n  * Security scanning\n* Continuous deployment to development and staging environments\n* Production releases:\n  * Scheduled bi-weekly\n  * Require manual approval\n  * Use blue-green or canary deployment strategies\n\n### 4.3 Version Control Strategy",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 33
+    }
+  },
+  {
+    "page_content": "yment strategies\n\n### 4.3 Version Control Strategy #### 4.3.1 Git Workflow\n* Tool: Git (hosted on GitHub Enterprise)\n* Branch Strategy: Gitflow\n  * `main`: Production-ready code\n  * `develop`: Integration branch for features\n  * `feature/*`: New features and non-emergency fixes\n  * `release/*`: Release preparation\n  * `hotfix/*`: Emergency production fixes",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 34
+    }
+  },
+  {
+    "page_content": "aration\n  * `hotfix/*`: Emergency production fixes #### 4.3.2 Commit Guidelines\n* Semantic commit messages:\n  * `feat:` New features\n  * `fix:` Bug fixes\n  * `docs:` Documentation changes\n  * `style:` Code formatting\n  * `refactor:` Code restructuring\n  * `perf:` Performance improvements\n  * `test:` Test additions or corrections\n  * `chore:` Maintenance tasks\n* Conventional commits linked to Jira tickets (e.g., `feat(AUTH-123): add biometric authentication`)",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 35
+    }
+  },
+  {
+    "page_content": "., `feat(AUTH-123): add biometric authentication`) #### 4.3.3 Release Management\n* Semantic versioning (MAJOR.MINOR.PATCH)\n* Automated changelog generation from commit messages\n* Release notes published to internal documentation portal\n* Post-release monitoring period with on-call support\n\n## 5. Security and Compliance\n\n### 5.1 Security Architecture",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 36
+    }
+  },
+  {
+    "page_content": "rity and Compliance\n\n### 5.1 Security Architecture #### 5.1.1 Authentication and Authorization\n* **User Authentication**:\n  * OAuth 2.0 implementation with JWT tokens\n  * Multi-factor authentication (MFA) via SMS, email, or authenticator apps\n  * Biometric authentication for mobile devices\n  * Session management with configurable timeouts\n* **Authorization**:\n  * Role-Based Access Control (RBAC) for administrative functions\n  * Attribute-Based Access Control (ABAC) for fine-grained permissions",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 37
+    }
+  },
+  {
+    "page_content": "Access Control (ABAC) for fine-grained permissions Access Control (ABAC) for fine-grained permissions * Regular permission audits and least-privilege enforcement",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 38
+    }
+  },
+  {
+    "page_content": "permission audits and least-privilege enforcement #### 5.1.2 Data Protection\n* **Encryption**:\n  * Data in transit: TLS 1.3 for all communications\n  * Data at rest: AES-256 encryption using AWS KMS\n  * Field-level encryption for PII and financial data\n  * Database column-level encryption for sensitive fields\n* **Data Classification**:\n  * Level 1: Public data\n  * Level 2: Internal use only\n  * Level 3: Confidential (PII, account data)\n  * Level 4: Restricted (payment credentials, authentication tokens)",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 39
+    }
+  },
+  {
+    "page_content": "icted (payment credentials, authentication tokens) #### 5.1.3 Network Security\n* **Perimeter Protection**:\n  * AWS WAF for web application protection\n  * Cloudflare for DDoS mitigation\n  * IP whitelisting for administrative endpoints\n* **Network Segmentation**:\n  * VPC with public, private, and restricted subnets\n  * Security groups with least-privilege rules\n  * Network ACLs as a secondary defense layer\n* **API Security**:\n  * Rate limiting to prevent abuse\n  * Input validation and sanitization\n  * Request signing for partner APIs",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 40
+    }
+  },
+  {
+    "page_content": "sanitization\n  * Request signing for partner APIs ### 5.2 Compliance Frameworks",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 41
+    }
+  },
+  {
+    "page_content": "### 5.2 Compliance Frameworks #### 5.2.1 Regulatory Compliance\n* **Digital Personal Data Protection Act, 2023 (DPDP)**: \n  * Data localization requirements\n  * User consent management\n  * Right to access and delete personal data\n* **General Data Protection Regulation (GDPR)**:\n  * Data subject rights\n  * Data Protection Impact Assessments\n  * Breach notification procedures\n* **Payment Card Industry Data Security Standard (PCI-DSS)**:\n  * Level 1 compliance for payment processing\n  * Regular penetration testing",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 42
+    }
+  },
+  {
+    "page_content": "payment processing\n  * Regular penetration testing payment processing\n  * Regular penetration testing * Cardholder data environment isolation",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 43
+    }
+  },
+  {
+    "page_content": "on testing * Cardholder data environment isolation #### 5.2.2 Industry Standards\n* **ISO 27001**: Information security management system\n* **OWASP Top 10**: Protection against common web vulnerabilities\n* **NIST Cybersecurity Framework**: Security control implementation\n\n#### 5.2.3 Compliance Monitoring\n* Quarterly internal audits\n* Annual external audits\n* Automated compliance checks in CI/CD pipeline\n* Continuous control monitoring via AWS Config\n\n### 5.3 Security Operations",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 44
+    }
+  },
+  {
+    "page_content": "toring via AWS Config\n\n### 5.3 Security Operations #### 5.3.1 Vulnerability Management\n* Regular scanning using:\n  * OWASP ZAP for dynamic application security testing\n  * Snyk for dependency vulnerabilities\n  * Custom scripts for business logic vulnerabilities\n* Severity classification:\n  * Critical: Immediate remediation (24 hours)\n  * High: Remediation within 7 days\n  * Medium: Remediation within 30 days\n  * Low: Next planned release",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 45
+    }
+  },
+  {
+    "page_content": "ation within 30 days\n  * Low: Next planned release #### 5.3.2 Incident Response\n* **Security Operations Center (SOC)**:\n  * 24/7 monitoring via Splunk\n  * Automated alerts based on MITRE ATT&CK framework\n  * Threat intelligence integration\n* **Incident Classification**:\n  * P0: Critical (data breach, service outage)\n  * P1: High (potential breach, significant impact)\n  * P2: Medium (limited impact)\n  * P3: Low (minimal impact)\n* **Response Procedure**:\n  * Identification and containment\n  * Evidence collection\n  * Remediation and recovery",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 46
+    }
+  },
+  {
+    "page_content": "* Evidence collection\n  * Remediation and recovery * Evidence collection\n  * Remediation and recovery * Post-incident analysis and lessons learned",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 47
+    }
+  },
+  {
+    "page_content": "overy * Post-incident analysis and lessons learned #### 5.3.3 Security Training\n* Mandatory security awareness training for all employees\n* Role-specific security training for developers, administrators\n* Quarterly phishing simulations\n* Security champions program within engineering teams\n\n## 6. Testing and Quality Assurance\n\n### 6.1 Testing Strategy",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 48
+    }
+  },
+  {
+    "page_content": "ng and Quality Assurance\n\n### 6.1 Testing Strategy #### 6.1.1 Test Pyramid\n* **Unit Tests**:\n  * Cover 90% of code base\n  * Focus on business logic and edge cases\n  * Implemented using Jest (Node.js), Pytest (Python), Go testing\n* **Integration Tests**:\n  * Validate microservice interactions\n  * Test database operations and external service integrations\n  * Implemented using Postman/Newman and custom test harnesses\n* **End-to-End Tests**:\n  * Simulate complete user journeys\n  * Cover critical business flows",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 49
+    }
+  },
+  {
+    "page_content": "te user journeys\n  * Cover critical business flows te user journeys\n  * Cover critical business flows * Implemented with Cypress (web) and Appium (mobile)",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 50
+    }
+  },
+  {
+    "page_content": "Implemented with Cypress (web) and Appium (mobile) #### 6.1.2 Specialized Testing\n* **Performance Testing**:\n  * Load testing with JMeter (target: 2,000 concurrent users)\n  * Stress testing to identify breaking points\n  * Endurance testing (24-hour continuous operation)\n  * Performance targets:\n    * API response time: P95 < 200ms\n    * Page load time: < 2 seconds\n* **Security Testing**:\n  * OWASP ZAP for vulnerability scanning\n  * Manual penetration testing quarterly\n  * Secure code reviews for critical components\n* **Accessibility Testing**:",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 51
+    }
+  },
+  {
+    "page_content": "r critical components\n* **Accessibility Testing**: r critical components\n* **Accessibility Testing**: * WCAG 2.1 AA compliance\n  * Screen reader compatibility\n  * Keyboard navigation support",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 52
+    }
+  },
+  {
+    "page_content": "ader compatibility\n  * Keyboard navigation support #### 6.1.3 Mobile Testing\n* Testing across multiple iOS and Android versions\n* Device farm for physical device testing\n* Mobile-specific scenarios (offline mode, interruptions)\n\n### 6.2 Test Automation\n\n#### 6.2.1 CI/CD Integration\n* All tests integrated into Jenkins pipelines\n* Parallelized test execution for faster feedback\n* Automatic retry for flaky tests (maximum 3 attempts)",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 53
+    }
+  },
+  {
+    "page_content": "tomatic retry for flaky tests (maximum 3 attempts) #### 6.2.2 Test Data Management\n* Anonymized production data for realistic testing\n* Data generators for edge cases and stress testing\n* On-demand test environment provisioning\n\n#### 6.2.3 Quality Gates\n* Codecov enforces minimum 85% test coverage\n* SonarQube quality gates for code smells and bugs\n* Performance regression detection (< 10% degradation)\n\n### 6.3 Defect Management",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 54
+    }
+  },
+  {
+    "page_content": "ion (< 10% degradation)\n\n### 6.3 Defect Management #### 6.3.1 Bug Tracking\n* Jira for logging and tracking defects\n* Required fields: steps to reproduce, expected vs. actual results, environment\n* Severity classification:\n  * S1 (Critical): System unusable, data corruption, security vulnerability\n  * S2 (Major): Major function impacted, no workaround\n  * S3 (Minor): Minor impact, workaround available\n  * S4 (Cosmetic): UI issues, typos, non-functional issues",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 55
+    }
+  },
+  {
+    "page_content": "Cosmetic): UI issues, typos, non-functional issues #### 6.3.2 Defect SLAs\n* S1: Resolution within 24 hours, immediate patch release if needed\n* S2: Resolution within 72 hours, included in next scheduled release\n* S3: Resolution within 2 weeks\n* S4: Prioritized based on business impact\n\n#### 6.3.3 Bug Triage Process\n* Daily triage meeting for new bugs\n* Weekly bug review for outstanding issues\n* Monthly quality metrics review\n\n## 7. Deployment and DevOps Practices\n\n### 7.1 CI/CD Pipeline",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 56
+    }
+  },
+  {
+    "page_content": "yment and DevOps Practices\n\n### 7.1 CI/CD Pipeline #### 7.1.1 Continuous Integration\n* Every commit triggers:\n  * Code compilation and static analysis\n  * Unit and integration tests\n  * Security scanning\n  * Code quality checks\n* Feature branches built and deployed to ephemeral environments",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 57
+    }
+  },
+  {
+    "page_content": "nches built and deployed to ephemeral environments #### 7.1.2 Continuous Deployment\n* **Staging Environment**:\n  * Automatic deployment from the `develop` branch\n  * Full test suite execution\n  * Performance testing\n* **Production Environment**:\n  * Scheduled deployments (bi-weekly)\n  * Blue-green deployment strategy\n  * Automated smoke tests post-deployment\n  * Automated rollback on failure",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 58
+    }
+  },
+  {
+    "page_content": "post-deployment\n  * Automated rollback on failure #### 7.1.3 Pipeline Technologies\n* Jenkins for build orchestration\n* ArgoCD for GitOps-based deployment\n* Nexus Repository for artifact storage\n* Prometheus and Grafana for deployment monitoring\n\n### 7.2 Infrastructure as Code (IaC)",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 59
+    }
+  },
+  {
+    "page_content": "t monitoring\n\n### 7.2 Infrastructure as Code (IaC) #### 7.2.1 Cloud Infrastructure\n* **Terraform Modules**:\n  * Network infrastructure (VPC, subnets, security groups)\n  * Compute resources (EC2, ECS, Lambda)\n  * Database services (RDS, DynamoDB)\n  * Storage and CDN (S3, CloudFront)\n* **Version Control**:\n  * Infrastructure code in Git repository\n  * PR-based changes with peer review\n  * Change approval process for production infrastructure",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 60
+    }
+  },
+  {
+    "page_content": "nge approval process for production infrastructure #### 7.2.2 Application Configuration\n* **Kubernetes Resources**:\n  * Helm charts for all microservices\n  * Kustomize for environment-specific configurations\n  * ConfigMaps and Secrets for application settings\n* **Config Management**:\n  * Environment variables for non-sensitive configuration\n  * AWS Parameter Store for sensitive configuration\n  * Feature flags via LaunchDarkly",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 61
+    }
+  },
+  {
+    "page_content": "e configuration\n  * Feature flags via LaunchDarkly #### 7.2.3 IaC Security\n* Terraform scanning with Checkov\n* IAM permissions audit with CloudTracker\n* Kubernetes security scanning with Kubesec\n\n### 7.3 Containerization Strategy\n\n#### 7.3.1 Docker Standards\n* Minimal base images (Alpine where possible)\n* Multi-stage builds to minimize image size\n* Non-root user execution\n* Image scanning with Trivy",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 62
+    }
+  },
+  {
+    "page_content": "on-root user execution\n* Image scanning with Trivy #### 7.3.2 Kubernetes Configuration\n* Resource limits and requests for all containers\n* Pod security policies enforced\n* Network policies controlling pod-to-pod communication\n* Horizontal Pod Autoscalers based on custom metrics\n\n#### 7.3.3 Registry and Artifact Management\n* Private Docker registry with vulnerability scanning\n* Image promotion process across environments\n* Immutable tags with git commit hashes\n* Image retention policies\n\n### 7.4 Release Management",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 63
+    }
+  },
+  {
+    "page_content": "age retention policies\n\n### 7.4 Release Management #### 7.4.1 Release Planning\n* Bi-weekly release schedule\n* Release planning meeting at sprint start\n* Release readiness review before deployment\n\n#### 7.4.2 Release Process\n* Release branch created from `develop`\n* Regression testing on release branch\n* Release notes compiled from Jira tickets\n* Change Advisory Board approval for production deployment",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 64
+    }
+  },
+  {
+    "page_content": "Advisory Board approval for production deployment #### 7.4.3 Hotfix Process\n* Critical issues patched directly from `main`\n* Abbreviated testing focused on the specific issue\n* Immediate deployment with post-deployment verification\n* Patch merged back to `develop` branch\n\n## 8. Monitoring and Maintenance\n\n### 8.1 Monitoring Strategy",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 65
+    }
+  },
+  {
+    "page_content": "oring and Maintenance\n\n### 8.1 Monitoring Strategy #### 8.1.1 Metrics and Dashboards\n* **Infrastructure Metrics**:\n  * CPU, memory, disk usage\n  * Network throughput and latency\n  * Container health and resource utilization\n* **Application Metrics**:\n  * Request rate, errors, duration (RED)\n  * Business KPIs (transactions, user signups)\n  * Database performance (query times, connection counts)\n* **Dashboards**:\n  * Executive summary\n  * Service health\n  * User experience\n  * Business metrics",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 66
+    }
+  },
+  {
+    "page_content": "ce health\n  * User experience\n  * Business metrics #### 8.1.2 Key Performance Indicators\n* **Technical KPIs**:\n  * API latency (P95 < 200ms)\n  * Error rate (< 0.1% of requests)\n  * Uptime (99.99%)\n  * CPU/Memory utilization (< 80%)\n* **Business KPIs**:\n  * Transaction success rate (> 99.9%)\n  * User session duration\n  * Feature adoption rates\n  * Conversion funnel metrics",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 67
+    }
+  },
+  {
+    "page_content": "ature adoption rates\n  * Conversion funnel metrics #### 8.1.3 Alerting Strategy\n* **Alert Channels**:\n  * PagerDuty for critical incidents (24/7 response)\n  * Slack for non-critical notifications\n  * Email for informational alerts\n* **Alert Configuration**:\n  * Avoid alert fatigue through tuned thresholds\n  * Multi-stage alerts (warning \u2192 critical)\n  * Auto-remediation where possible\n  * Clear ownership and escalation paths\n\n### 8.2 Logging Framework",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 68
+    }
+  },
+  {
+    "page_content": "ip and escalation paths\n\n### 8.2 Logging Framework #### 8.2.1 Log Architecture\n* **Centralized Logging**:\n  * ELK Stack (Elasticsearch, Logstash, Kibana)\n  * Structured logging format (JSON)\n  * Consistent correlation IDs across services\n* **Log Categories**:\n  * Application logs\n  * Access logs\n  * Audit logs\n  * System logs",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 69
+    }
+  },
+  {
+    "page_content": "ogs\n  * Access logs\n  * Audit logs\n  * System logs #### 8.2.2 Log Management\n* **Retention Policies**:\n  * Hot storage: 30 days (full resolution)\n  * Warm storage: 90 days (aggregated)\n  * Cold storage: 1 year (archival in S3)\n* **Log Security**:\n  * PII redaction in logs\n  * Encrypted transport and storage\n  * Access control on log viewing\n\n#### 8.2.3 Log Analysis\n* Automated pattern detection\n* Anomaly detection using machine learning\n* Business insights extraction\n\n### 8.3 Maintenance Procedures",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 70
+    }
+  },
+  {
+    "page_content": "nsights extraction\n\n### 8.3 Maintenance Procedures #### 8.3.1 Routine Maintenance\n* **Patching Schedule**:\n  * OS updates: Monthly\n  * Dependency updates: Bi-weekly\n  * Critical security patches: Within 48 hours\n* **Database Maintenance**:\n  * Index optimization: Weekly\n  * Vacuum and analyze: Daily\n  * Statistics update: Daily\n\n#### 8.3.2 Capacity Planning\n* Quarterly infrastructure review\n* Growth projections and scaling recommendations\n* Cost optimization analysis",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 71
+    }
+  },
+  {
+    "page_content": "aling recommendations\n* Cost optimization analysis #### 8.3.3 Technical Debt Management\n* Dedicated 20% of sprint capacity to technical debt\n* Quarterly architectural review\n* Deprecation strategy for legacy components\n\n## 9. Future Roadmap\n\n### 9.1 Short-Term Initiatives (Q2\u2013Q4 2025)",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 72
+    }
+  },
+  {
+    "page_content": "admap\n\n### 9.1 Short-Term Initiatives (Q2\u2013Q4 2025) #### 9.1.1 AI and Machine Learning Integration\n* **Personalized Financial Insights**:\n  * Spending pattern recognition\n  * Anomaly detection for fraud prevention\n  * Budget recommendations based on user behavior\n* **Chatbot Implementation**:\n  * Natural language processing for customer support\n  * Financial advisor virtual assistant\n  * Multi-language support",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 73
+    }
+  },
+  {
+    "page_content": "visor virtual assistant\n  * Multi-language support #### 9.1.2 Blockchain and Cryptocurrency\n* **Digital Assets Support**:\n  * Cryptocurrency wallet integration\n  * Support for major cryptocurrencies (Bitcoin, Ethereum)\n  * Blockchain-based transaction verification\n* **Smart Contracts**:\n  * Automated lending agreements\n  * Programmatic escrow services\n  * Transparent audit trails",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 74
+    }
+  },
+  {
+    "page_content": "matic escrow services\n  * Transparent audit trails #### 9.1.3 Localization and Internationalization\n* **Language Support Expansion**:\n  * Hindi, Spanish, Mandarin, Arabic\n  * Right-to-left (RTL) language support\n  * Culturally sensitive financial terminology\n* **Regional Compliance**:\n  * Regulatory adapters for new markets\n  * Regional payment method integration\n\n### 9.2 Long-Term Strategic Direction (2026\u20132027)",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 75
+    }
+  },
+  {
+    "page_content": "### 9.2 Long-Term Strategic Direction (2026\u20132027) #### 9.2.1 Global Market Expansion\n* **Geographic Targets**:\n  * Latin America (Brazil, Mexico)\n  * Africa (Nigeria, Kenya)\n  * Southeast Asia (Vietnam, Philippines)\n* **Infrastructure**:\n  * Regional data centers\n  * Edge computing for lower latency\n  * Multi-region high availability",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 76
+    }
+  },
+  {
+    "page_content": "r lower latency\n  * Multi-region high availability #### 9.2.2 Open Banking Ecosystem\n* **API Marketplace**:\n  * Developer portal and SDK\n  * Partner integration platform\n  * Revenue sharing model\n* **Regulatory Compliance**:\n  * PSD2 and equivalent standards\n  * Strong Customer Authentication (SCA)\n  * Consent management framework",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 77
+    }
+  },
+  {
+    "page_content": "hentication (SCA)\n  * Consent management framework #### 9.2.3 Next-Generation Infrastructure\n* **Serverless Architecture**:\n  * Function-as-a-Service for suitable workloads\n  * Event-driven processing\n  * Pay-per-use cost model\n* **Zero-Downtime Operations**:\n  * Advanced canary deployments with Istio\n  * Self-healing infrastructure\n  * Chaos engineering practice\n\n## 10. Appendices\n\n### 10.1 Glossary of Terms",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 78
+    }
+  },
+  {
+    "page_content": "ice\n\n## 10. Appendices\n\n### 10.1 Glossary of Terms | Term | Definition |\n|------|------------|\n| ACID | Atomicity, Consistency, Isolation, Durability - properties of database transactions |\n| API | Application Programming Interface |\n| CIDR | Classless Inter-Domain Routing - IP address allocation method |\n| FinTech | Financial Technology |\n| JWT | JSON Web Token - compact, URL-safe means of representing claims between two parties |\n| Microservices | Architectural style structuring an application as a collection of loosely coupled services |",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 79
+    }
+  },
+  {
+    "page_content": "tion as a collection of loosely coupled services | tion as a collection of loosely coupled services | | OAuth 2.0 | Industry-standard protocol for authorization |\n| PII | Personally Identifiable Information |\n| REST | Representational State Transfer - architectural style for distributed systems |\n| SPA | Single Page Application |",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 80
+    }
+  },
+  {
+    "page_content": "ibuted systems |\n| SPA | Single Page Application | ### 10.2 Reference Documents\n\n| Document | Location | Purpose |\n|----------|----------|---------|\n| AWS Well-Architected Framework | Internal Wiki | Cloud architecture best practices |\n| PCI-DSS Guidelines | Security Portal | Payment security compliance |\n| Kubernetes Documentation | kubernetes.io | Container orchestration reference |\n| OWASP Security Standards | Internal Wiki | Web application security |\n| Data Protection Policy | Legal Repository | Data handling requirements |",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 81
+    }
+  },
+  {
+    "page_content": "| Legal Repository | Data handling requirements | ### 10.3 Contact Information\n\n| Team | Email | Response SLA |\n|------|-------|--------------|\n| Engineering Lead | engineering@finsolve.com | 4 hours |\n| Security Team | security@finsolve.com | 1 hour |\n| DevOps Support | devops@finsolve.com | 2 hours |\n| Data Protection Officer | dpo@finsolve.com | 24 hours |\n| API Support | api-support@finsolve.com | 8 hours |\n\n---",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 82
+    }
+  },
+  {
+    "page_content": "upport | api-support@finsolve.com | 8 hours |\n\n--- *Note: This document is a living artifact and will be updated quarterly to reflect changes in architecture, processes, or technologies. For clarifications, contact the Engineering Lead at engineering@finsolve.com.*\n\n*Last Updated: May 14, 2025*",
+    "metadata": {
+      "source": "engineering_master_doc.md",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/engineering/engineering_master_doc.md",
+      "file_type": "markdown",
+      "role": "engineering",
+      "chunk_id": 83
+    }
+  }
+]

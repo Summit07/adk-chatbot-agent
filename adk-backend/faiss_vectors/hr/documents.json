@@ -1,0 +1,1102 @@
+[
+  {
+    "page_content": "Record 1 from hr_data.csv: Employee Id: FINEMP1000 | Full Name: Aadhya Patel | Role: Sales Manager | Department: Sales | Email: aadhya.patel@fintechco.com | Location: Ahmedabad | Date Of Birth: 1991-04-03 | Date Of Joining: 2018-11-20 | Manager Id: FINEMP1006 | Salary: 1332478.37 | Leave Balance: 22 | Leaves Taken: 11 | Attendance Pct: 99.31 | Performance Rating: 3 | Last Review Date: 2024-05-21",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 1,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 2 from hr_data.csv: Employee Id: FINEMP1001 | Full Name: Isha Chowdhury | Role: Credit Officer | Department: Finance | Email: isha.chowdhury@fintechco.com | Location: Pune | Date Of Birth: 1995-09-21 | Date Of Joining: 2021-05-20 | Manager Id: FINEMP1005 | Salary: 1491158.23 | Leave Balance: 8 | Leaves Taken: 3 | Attendance Pct: 85.15 | Performance Rating: 5 | Last Review Date: 2024-01-20",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 2,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 3 from hr_data.csv: Employee Id: FINEMP1002 | Full Name: Sakshi Malhotra | Role: Relationship Manager | Department: Sales | Email: sakshi.malhotra@fintechco.com | Location: Ahmedabad | Date Of Birth: 1993-08-05 | Date Of Joining: 2023-04-17 | Manager Id: FINEMP1008 | Salary: 1448927.95 | Leave Balance: 21 | Leaves Taken: 7 | Attendance Pct: 86.31 | Performance Rating: 2 | Last Review Date: 2025-02-11",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 3,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 4 from hr_data.csv: Employee Id: FINEMP1003 | Full Name: Krishna Malhotra | Role: Business Analyst | Department: Business | Email: krishna.malhotra@fintechco.com | Location: Pune | Date Of Birth: 1984-12-20 | Date Of Joining: 2018-06-10 | Manager Id: FINEMP1003 | Salary: 519865.26 | Leave Balance: 12 | Leaves Taken: 5 | Attendance Pct: 84.34 | Performance Rating: 1 | Last Review Date: 2024-07-24",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 4,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 5 from hr_data.csv: Employee Id: FINEMP1004 | Full Name: Aadhya Saxena | Role: Marketing Manager | Department: Marketing | Email: aadhya.saxena@fintechco.com | Location: Lucknow | Date Of Birth: 1986-03-31 | Date Of Joining: 2022-12-20 | Manager Id: FINEMP1008 | Salary: 1922205.04 | Leave Balance: 21 | Leaves Taken: 10 | Attendance Pct: 86.03 | Performance Rating: 3 | Last Review Date: 2024-01-12",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 5,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 6 from hr_data.csv: Employee Id: FINEMP1005 | Full Name: Shaurya Joshi | Role: Financial Analyst | Department: Finance | Email: shaurya.joshi@fintechco.com | Location: Delhi | Date Of Birth: 1977-05-28 | Date Of Joining: 2020-10-31 | Manager Id: FINEMP1009 | Salary: 1085205.18 | Leave Balance: 4 | Leaves Taken: 4 | Attendance Pct: 82.77 | Performance Rating: 2 | Last Review Date: 2024-09-15",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 6,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 7 from hr_data.csv: Employee Id: FINEMP1006 | Full Name: Sara Sharma | Role: QA Engineer | Department: Quality Assurance | Email: sara.sharma@fintechco.com | Location: Delhi | Date Of Birth: 1989-12-26 | Date Of Joining: 2021-05-15 | Manager Id: FINEMP1004 | Salary: 660681.91 | Leave Balance: 11 | Leaves Taken: 10 | Attendance Pct: 96.49 | Performance Rating: 2 | Last Review Date: 2024-02-26",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 7,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 8 from hr_data.csv: Employee Id: FINEMP1007 | Full Name: Prisha Mehta | Role: Marketing Manager | Department: Marketing | Email: prisha.mehta@fintechco.com | Location: Bengaluru | Date Of Birth: 1976-11-01 | Date Of Joining: 2020-11-30 | Manager Id: FINEMP1000 | Salary: 1149019.58 | Leave Balance: 11 | Leaves Taken: 10 | Attendance Pct: 82.97 | Performance Rating: 4 | Last Review Date: 2024-01-31",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 8,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 9 from hr_data.csv: Employee Id: FINEMP1008 | Full Name: Aadhya Chowdhury | Role: Customer Support | Department: Operations | Email: aadhya.chowdhury@fintechco.com | Location: Mumbai | Date Of Birth: 1977-06-18 | Date Of Joining: 2019-02-12 | Manager Id: FINEMP1007 | Salary: 370315.98 | Leave Balance: 7 | Leaves Taken: 5 | Attendance Pct: 96.92 | Performance Rating: 5 | Last Review Date: 2024-08-07",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 9,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 10 from hr_data.csv: Employee Id: FINEMP1009 | Full Name: Sai Gupta | Role: Credit Officer | Department: Finance | Email: sai.gupta@fintechco.com | Location: Hyderabad | Date Of Birth: 1976-09-21 | Date Of Joining: 2021-10-13 | Manager Id: FINEMP1009 | Salary: 309717.04 | Leave Balance: 10 | Leaves Taken: 4 | Attendance Pct: 90.29 | Performance Rating: 2 | Last Review Date: 2025-04-22",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 10,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 11 from hr_data.csv: Employee Id: FINEMP1010 | Full Name: Vihaan Chowdhury | Role: HR Manager | Department: HR | Email: vihaan.chowdhury@fintechco.com | Location: Kolkata | Date Of Birth: 1996-12-31 | Date Of Joining: 2021-10-23 | Manager Id: FINEMP1007 | Salary: 1201969.11 | Leave Balance: 10 | Leaves Taken: 2 | Attendance Pct: 99.98 | Performance Rating: 5 | Last Review Date: 2024-04-20",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 11,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 12 from hr_data.csv: Employee Id: FINEMP1011 | Full Name: Sai Sharma | Role: Business Analyst | Department: Business | Email: sai.sharma@fintechco.com | Location: Ahmedabad | Date Of Birth: 1975-03-02 | Date Of Joining: 2021-05-21 | Manager Id: FINEMP1004 | Salary: 1129637.9 | Leave Balance: 24 | Leaves Taken: 7 | Attendance Pct: 97.41 | Performance Rating: 5 | Last Review Date: 2024-01-07",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 12,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 13 from hr_data.csv: Employee Id: FINEMP1012 | Full Name: Ishaan Patel | Role: Security Engineer | Department: Technology | Email: ishaan.patel@fintechco.com | Location: Hyderabad | Date Of Birth: 1977-08-20 | Date Of Joining: 2021-03-14 | Manager Id: FINEMP1007 | Salary: 1703783.22 | Leave Balance: 13 | Leaves Taken: 1 | Attendance Pct: 97.57 | Performance Rating: 3 | Last Review Date: 2024-11-28",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 13,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 14 from hr_data.csv: Employee Id: FINEMP1013 | Full Name: Prisha Banerjee | Role: Security Engineer | Department: Technology | Email: prisha.banerjee@fintechco.com | Location: Hyderabad | Date Of Birth: 1982-02-25 | Date Of Joining: 2020-04-12 | Manager Id: FINEMP1009 | Salary: 759800.28 | Leave Balance: 8 | Leaves Taken: 2 | Attendance Pct: 99.38 | Performance Rating: 1 | Last Review Date: 2024-11-06",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 14,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 15 from hr_data.csv: Employee Id: FINEMP1014 | Full Name: Isha Desai | Role: Treasury Analyst | Department: Finance | Email: isha.desai@fintechco.com | Location: Chennai | Date Of Birth: 1983-11-05 | Date Of Joining: 2023-03-25 | Manager Id: FINEMP1002 | Salary: 467884.86 | Leave Balance: 17 | Leaves Taken: 8 | Attendance Pct: 87.03 | Performance Rating: 3 | Last Review Date: 2024-06-18",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 15,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 16 from hr_data.csv: Employee Id: FINEMP1015 | Full Name: Ananya Singh | Role: HR Manager | Department: HR | Email: ananya.singh@fintechco.com | Location: Ahmedabad | Date Of Birth: 1994-07-14 | Date Of Joining: 2018-08-17 | Manager Id: FINEMP1001 | Salary: 1074426.0 | Leave Balance: 1 | Leaves Taken: 0 | Attendance Pct: 86.84 | Performance Rating: 4 | Last Review Date: 2024-07-06",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 16,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 17 from hr_data.csv: Employee Id: FINEMP1016 | Full Name: Ananya Reddy | Role: Relationship Manager | Department: Sales | Email: ananya.reddy@fintechco.com | Location: Ahmedabad | Date Of Birth: 1980-10-27 | Date Of Joining: 2020-07-10 | Manager Id: FINEMP1003 | Salary: 1876390.13 | Leave Balance: 28 | Leaves Taken: 5 | Attendance Pct: 85.52 | Performance Rating: 5 | Last Review Date: 2025-03-16",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 17,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 18 from hr_data.csv: Employee Id: FINEMP1017 | Full Name: Prisha Saxena | Role: DevOps Engineer | Department: Technology | Email: prisha.saxena@fintechco.com | Location: Bengaluru | Date Of Birth: 1977-05-17 | Date Of Joining: 2019-10-20 | Manager Id: FINEMP1004 | Salary: 526736.68 | Leave Balance: 20 | Leaves Taken: 6 | Attendance Pct: 88.24 | Performance Rating: 1 | Last Review Date: 2025-04-10",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 18,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 19 from hr_data.csv: Employee Id: FINEMP1018 | Full Name: Vivaan Reddy | Role: Compliance Officer | Department: Compliance | Email: vivaan.reddy@fintechco.com | Location: Chennai | Date Of Birth: 1975-11-20 | Date Of Joining: 2024-11-17 | Manager Id: FINEMP1001 | Salary: 480639.52 | Leave Balance: 29 | Leaves Taken: 17 | Attendance Pct: 89.53 | Performance Rating: 5 | Last Review Date: 2024-05-09",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 19,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 20 from hr_data.csv: Employee Id: FINEMP1019 | Full Name: Isha Chowdhury | Role: Relationship Manager | Department: Sales | Email: isha.chowdhury@fintechco.com | Location: Lucknow | Date Of Birth: 1985-08-21 | Date Of Joining: 2019-03-06 | Manager Id: FINEMP1000 | Salary: 443210.71 | Leave Balance: 11 | Leaves Taken: 3 | Attendance Pct: 87.92 | Performance Rating: 5 | Last Review Date: 2024-12-20",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 20,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 21 from hr_data.csv: Employee Id: FINEMP1020 | Full Name: Krishna Verma | Role: Sales Manager | Department: Sales | Email: krishna.verma@fintechco.com | Location: Mumbai | Date Of Birth: 1978-06-25 | Date Of Joining: 2024-11-29 | Manager Id: FINEMP1007 | Salary: 969422.69 | Leave Balance: 24 | Leaves Taken: 13 | Attendance Pct: 94.35 | Performance Rating: 1 | Last Review Date: 2024-09-14",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 21,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 22 from hr_data.csv: Employee Id: FINEMP1021 | Full Name: Vihaan Verma | Role: Treasury Analyst | Department: Finance | Email: vihaan.verma@fintechco.com | Location: Delhi | Date Of Birth: 1976-07-27 | Date Of Joining: 2022-05-29 | Manager Id: FINEMP1006 | Salary: 1940128.43 | Leave Balance: 23 | Leaves Taken: 4 | Attendance Pct: 83.76 | Performance Rating: 1 | Last Review Date: 2025-03-14",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 22,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 23 from hr_data.csv: Employee Id: FINEMP1022 | Full Name: Sai Khan | Role: Customer Support | Department: Operations | Email: sai.khan@fintechco.com | Location: Kolkata | Date Of Birth: 1988-06-03 | Date Of Joining: 2023-09-07 | Manager Id: FINEMP1005 | Salary: 1392523.21 | Leave Balance: 9 | Leaves Taken: 4 | Attendance Pct: 81.41 | Performance Rating: 1 | Last Review Date: 2025-03-31",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 23,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 24 from hr_data.csv: Employee Id: FINEMP1023 | Full Name: Krishna Gupta | Role: Business Analyst | Department: Business | Email: krishna.gupta@fintechco.com | Location: Lucknow | Date Of Birth: 1992-03-23 | Date Of Joining: 2024-05-06 | Manager Id: FINEMP1004 | Salary: 1154429.09 | Leave Balance: 16 | Leaves Taken: 7 | Attendance Pct: 80.64 | Performance Rating: 2 | Last Review Date: 2024-01-06",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 24,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 25 from hr_data.csv: Employee Id: FINEMP1024 | Full Name: Reyansh Mehta | Role: Security Engineer | Department: Technology | Email: reyansh.mehta@fintechco.com | Location: Delhi | Date Of Birth: 1994-12-19 | Date Of Joining: 2023-03-23 | Manager Id: FINEMP1001 | Salary: 611560.84 | Leave Balance: 29 | Leaves Taken: 8 | Attendance Pct: 91.43 | Performance Rating: 2 | Last Review Date: 2025-01-17",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 25,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 26 from hr_data.csv: Employee Id: FINEMP1025 | Full Name: Krishna Reddy | Role: Marketing Manager | Department: Marketing | Email: krishna.reddy@fintechco.com | Location: Hyderabad | Date Of Birth: 1999-06-08 | Date Of Joining: 2021-06-12 | Manager Id: FINEMP1004 | Salary: 340969.05 | Leave Balance: 18 | Leaves Taken: 4 | Attendance Pct: 84.73 | Performance Rating: 3 | Last Review Date: 2024-04-05",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 26,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 27 from hr_data.csv: Employee Id: FINEMP1026 | Full Name: Ishaan Patel | Role: Blockchain Developer | Department: Technology | Email: ishaan.patel@fintechco.com | Location: Delhi | Date Of Birth: 1983-12-04 | Date Of Joining: 2024-08-25 | Manager Id: FINEMP1007 | Salary: 1836299.49 | Leave Balance: 14 | Leaves Taken: 13 | Attendance Pct: 86.13 | Performance Rating: 1 | Last Review Date: 2024-12-12",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 27,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 28 from hr_data.csv: Employee Id: FINEMP1027 | Full Name: Myra Desai | Role: Security Engineer | Department: Technology | Email: myra.desai@fintechco.com | Location: Ahmedabad | Date Of Birth: 1978-10-20 | Date Of Joining: 2019-02-25 | Manager Id: FINEMP1009 | Salary: 1710679.64 | Leave Balance: 4 | Leaves Taken: 2 | Attendance Pct: 96.01 | Performance Rating: 1 | Last Review Date: 2024-06-08",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 28,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 29 from hr_data.csv: Employee Id: FINEMP1028 | Full Name: Isha Nair | Role: Compliance Officer | Department: Compliance | Email: isha.nair@fintechco.com | Location: Bengaluru | Date Of Birth: 1983-11-14 | Date Of Joining: 2024-06-04 | Manager Id: FINEMP1007 | Salary: 1343177.54 | Leave Balance: 20 | Leaves Taken: 6 | Attendance Pct: 96.85 | Performance Rating: 4 | Last Review Date: 2025-03-14",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 29,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 30 from hr_data.csv: Employee Id: FINEMP1029 | Full Name: Aditya Patel | Role: Data Analyst | Department: Data | Email: aditya.patel@fintechco.com | Location: Pune | Date Of Birth: 1997-06-28 | Date Of Joining: 2020-01-17 | Manager Id: FINEMP1009 | Salary: 1128053.06 | Leave Balance: 23 | Leaves Taken: 11 | Attendance Pct: 97.48 | Performance Rating: 2 | Last Review Date: 2025-02-21",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 30,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 31 from hr_data.csv: Employee Id: FINEMP1030 | Full Name: Vihaan Reddy | Role: Data Scientist | Department: Data | Email: vihaan.reddy@fintechco.com | Location: Chennai | Date Of Birth: 1984-01-30 | Date Of Joining: 2020-04-27 | Manager Id: FINEMP1003 | Salary: 436056.24 | Leave Balance: 25 | Leaves Taken: 13 | Attendance Pct: 90.6 | Performance Rating: 5 | Last Review Date: 2024-02-07",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 31,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 32 from hr_data.csv: Employee Id: FINEMP1031 | Full Name: Isha Desai | Role: Compliance Officer | Department: Compliance | Email: isha.desai@fintechco.com | Location: Lucknow | Date Of Birth: 1996-06-26 | Date Of Joining: 2023-12-16 | Manager Id: FINEMP1009 | Salary: 1363418.93 | Leave Balance: 6 | Leaves Taken: 6 | Attendance Pct: 84.54 | Performance Rating: 5 | Last Review Date: 2024-12-14",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 32,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 33 from hr_data.csv: Employee Id: FINEMP1032 | Full Name: Arjun Desai | Role: Financial Analyst | Department: Finance | Email: arjun.desai@fintechco.com | Location: Ahmedabad | Date Of Birth: 1985-01-29 | Date Of Joining: 2024-10-21 | Manager Id: FINEMP1009 | Salary: 1069322.39 | Leave Balance: 29 | Leaves Taken: 24 | Attendance Pct: 96.83 | Performance Rating: 1 | Last Review Date: 2024-01-20",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 33,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 34 from hr_data.csv: Employee Id: FINEMP1033 | Full Name: Saanvi Bhat | Role: Risk Analyst | Department: Risk | Email: saanvi.bhat@fintechco.com | Location: Hyderabad | Date Of Birth: 1985-10-07 | Date Of Joining: 2022-06-26 | Manager Id: FINEMP1003 | Salary: 1513021.23 | Leave Balance: 8 | Leaves Taken: 2 | Attendance Pct: 97.62 | Performance Rating: 1 | Last Review Date: 2024-10-09",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 34,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 35 from hr_data.csv: Employee Id: FINEMP1034 | Full Name: Diya Desai | Role: Marketing Manager | Department: Marketing | Email: diya.desai@fintechco.com | Location: Ahmedabad | Date Of Birth: 1980-09-05 | Date Of Joining: 2023-01-09 | Manager Id: FINEMP1002 | Salary: 1243560.93 | Leave Balance: 26 | Leaves Taken: 4 | Attendance Pct: 97.76 | Performance Rating: 2 | Last Review Date: 2024-09-08",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 35,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 36 from hr_data.csv: Employee Id: FINEMP1035 | Full Name: Arjun Chopra | Role: Treasury Analyst | Department: Finance | Email: arjun.chopra@fintechco.com | Location: Bengaluru | Date Of Birth: 1991-04-25 | Date Of Joining: 2019-02-20 | Manager Id: FINEMP1005 | Salary: 1507283.59 | Leave Balance: 21 | Leaves Taken: 11 | Attendance Pct: 80.39 | Performance Rating: 3 | Last Review Date: 2025-04-04",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 36,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 37 from hr_data.csv: Employee Id: FINEMP1036 | Full Name: Avni Khan | Role: Business Analyst | Department: Business | Email: avni.khan@fintechco.com | Location: Hyderabad | Date Of Birth: 1977-11-16 | Date Of Joining: 2022-05-08 | Manager Id: FINEMP1002 | Salary: 1875290.4 | Leave Balance: 17 | Leaves Taken: 10 | Attendance Pct: 91.5 | Performance Rating: 4 | Last Review Date: 2024-07-05",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 37,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 38 from hr_data.csv: Employee Id: FINEMP1037 | Full Name: Vihaan Garg | Role: Sales Manager | Department: Sales | Email: vihaan.garg@fintechco.com | Location: Jaipur | Date Of Birth: 1986-08-12 | Date Of Joining: 2023-02-05 | Manager Id: FINEMP1001 | Salary: 403990.23 | Leave Balance: 19 | Leaves Taken: 19 | Attendance Pct: 99.74 | Performance Rating: 5 | Last Review Date: 2024-01-10",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 38,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 39 from hr_data.csv: Employee Id: FINEMP1038 | Full Name: Diya Bhat | Role: Security Engineer | Department: Technology | Email: diya.bhat@fintechco.com | Location: Pune | Date Of Birth: 1994-01-23 | Date Of Joining: 2018-02-22 | Manager Id: FINEMP1007 | Salary: 1152589.39 | Leave Balance: 4 | Leaves Taken: 3 | Attendance Pct: 92.5 | Performance Rating: 4 | Last Review Date: 2024-05-13",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 39,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 40 from hr_data.csv: Employee Id: FINEMP1039 | Full Name: Sai Desai | Role: DevOps Engineer | Department: Technology | Email: sai.desai@fintechco.com | Location: Bengaluru | Date Of Birth: 1994-08-25 | Date Of Joining: 2021-08-28 | Manager Id: FINEMP1005 | Salary: 1246312.4 | Leave Balance: 10 | Leaves Taken: 3 | Attendance Pct: 90.36 | Performance Rating: 5 | Last Review Date: 2024-10-24",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 40,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 41 from hr_data.csv: Employee Id: FINEMP1040 | Full Name: Vihaan Reddy | Role: QA Engineer | Department: Quality Assurance | Email: vihaan.reddy@fintechco.com | Location: Hyderabad | Date Of Birth: 1985-02-08 | Date Of Joining: 2021-04-23 | Manager Id: FINEMP1006 | Salary: 1039818.46 | Leave Balance: 8 | Leaves Taken: 7 | Attendance Pct: 94.28 | Performance Rating: 3 | Last Review Date: 2024-03-24",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 41,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 42 from hr_data.csv: Employee Id: FINEMP1041 | Full Name: Shaurya Joshi | Role: Relationship Manager | Department: Sales | Email: shaurya.joshi@fintechco.com | Location: Mumbai | Date Of Birth: 1995-01-15 | Date Of Joining: 2023-06-15 | Manager Id: FINEMP1000 | Salary: 1703490.23 | Leave Balance: 7 | Leaves Taken: 6 | Attendance Pct: 90.84 | Performance Rating: 1 | Last Review Date: 2024-07-30",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 42,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 43 from hr_data.csv: Employee Id: FINEMP1042 | Full Name: Vihaan Desai | Role: Customer Support | Department: Operations | Email: vihaan.desai@fintechco.com | Location: Pune | Date Of Birth: 1992-12-01 | Date Of Joining: 2024-03-28 | Manager Id: FINEMP1007 | Salary: 1785167.47 | Leave Balance: 16 | Leaves Taken: 1 | Attendance Pct: 89.15 | Performance Rating: 4 | Last Review Date: 2025-04-28",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 43,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 44 from hr_data.csv: Employee Id: FINEMP1043 | Full Name: Aadhya Singh | Role: Sales Manager | Department: Sales | Email: aadhya.singh@fintechco.com | Location: Pune | Date Of Birth: 1984-05-24 | Date Of Joining: 2024-06-02 | Manager Id: FINEMP1000 | Salary: 849227.01 | Leave Balance: 17 | Leaves Taken: 14 | Attendance Pct: 91.97 | Performance Rating: 4 | Last Review Date: 2024-02-16",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 44,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 45 from hr_data.csv: Employee Id: FINEMP1044 | Full Name: Isha Desai | Role: Software Engineer | Department: Technology | Email: isha.desai@fintechco.com | Location: Chennai | Date Of Birth: 1988-12-22 | Date Of Joining: 2021-12-03 | Manager Id: FINEMP1008 | Salary: 667541.44 | Leave Balance: 9 | Leaves Taken: 1 | Attendance Pct: 88.61 | Performance Rating: 5 | Last Review Date: 2024-09-13",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 45,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 46 from hr_data.csv: Employee Id: FINEMP1045 | Full Name: Ananya Banerjee | Role: Data Analyst | Department: Data | Email: ananya.banerjee@fintechco.com | Location: Mumbai | Date Of Birth: 1996-04-07 | Date Of Joining: 2023-10-29 | Manager Id: FINEMP1000 | Salary: 911824.83 | Leave Balance: 14 | Leaves Taken: 4 | Attendance Pct: 99.1 | Performance Rating: 4 | Last Review Date: 2025-02-05",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 46,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 47 from hr_data.csv: Employee Id: FINEMP1046 | Full Name: Shaurya Joshi | Role: Marketing Manager | Department: Marketing | Email: shaurya.joshi@fintechco.com | Location: Kolkata | Date Of Birth: 1987-12-21 | Date Of Joining: 2018-11-03 | Manager Id: FINEMP1008 | Salary: 865704.81 | Leave Balance: 19 | Leaves Taken: 17 | Attendance Pct: 94.1 | Performance Rating: 1 | Last Review Date: 2024-04-13",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 47,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 48 from hr_data.csv: Employee Id: FINEMP1047 | Full Name: Ishaan Singh | Role: Business Analyst | Department: Business | Email: ishaan.singh@fintechco.com | Location: Chennai | Date Of Birth: 1981-11-25 | Date Of Joining: 2018-11-25 | Manager Id: FINEMP1007 | Salary: 1858162.08 | Leave Balance: 24 | Leaves Taken: 24 | Attendance Pct: 86.19 | Performance Rating: 5 | Last Review Date: 2025-03-06",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 48,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 49 from hr_data.csv: Employee Id: FINEMP1048 | Full Name: Isha Singh | Role: Financial Analyst | Department: Finance | Email: isha.singh@fintechco.com | Location: Delhi | Date Of Birth: 1994-10-22 | Date Of Joining: 2023-03-26 | Manager Id: FINEMP1008 | Salary: 1386670.96 | Leave Balance: 14 | Leaves Taken: 7 | Attendance Pct: 98.85 | Performance Rating: 3 | Last Review Date: 2024-07-31",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 49,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 50 from hr_data.csv: Employee Id: FINEMP1049 | Full Name: Arjun Garg | Role: Product Manager | Department: Product | Email: arjun.garg@fintechco.com | Location: Hyderabad | Date Of Birth: 1977-09-17 | Date Of Joining: 2024-05-08 | Manager Id: FINEMP1005 | Salary: 1447037.81 | Leave Balance: 13 | Leaves Taken: 4 | Attendance Pct: 85.89 | Performance Rating: 5 | Last Review Date: 2024-02-01",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 50,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 51 from hr_data.csv: Employee Id: FINEMP1050 | Full Name: Myra Gupta | Role: QA Engineer | Department: Quality Assurance | Email: myra.gupta@fintechco.com | Location: Lucknow | Date Of Birth: 1982-10-12 | Date Of Joining: 2021-02-01 | Manager Id: FINEMP1008 | Salary: 865633.34 | Leave Balance: 25 | Leaves Taken: 6 | Attendance Pct: 97.9 | Performance Rating: 1 | Last Review Date: 2024-05-17",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 51,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 52 from hr_data.csv: Employee Id: FINEMP1051 | Full Name: Reyansh Saxena | Role: Security Engineer | Department: Technology | Email: reyansh.saxena@fintechco.com | Location: Bengaluru | Date Of Birth: 1992-10-09 | Date Of Joining: 2023-09-01 | Manager Id: FINEMP1000 | Salary: 1064443.02 | Leave Balance: 26 | Leaves Taken: 2 | Attendance Pct: 80.35 | Performance Rating: 4 | Last Review Date: 2025-04-15",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 52,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 53 from hr_data.csv: Employee Id: FINEMP1052 | Full Name: Ishaan Singh | Role: Relationship Manager | Department: Sales | Email: ishaan.singh@fintechco.com | Location: Kolkata | Date Of Birth: 1998-05-14 | Date Of Joining: 2018-07-09 | Manager Id: FINEMP1000 | Salary: 1673343.38 | Leave Balance: 0 | Leaves Taken: 0 | Attendance Pct: 80.95 | Performance Rating: 4 | Last Review Date: 2024-06-08",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 53,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 54 from hr_data.csv: Employee Id: FINEMP1053 | Full Name: Isha Sharma | Role: Customer Support | Department: Operations | Email: isha.sharma@fintechco.com | Location: Kolkata | Date Of Birth: 1991-12-07 | Date Of Joining: 2020-11-08 | Manager Id: FINEMP1002 | Salary: 1502270.01 | Leave Balance: 7 | Leaves Taken: 7 | Attendance Pct: 91.65 | Performance Rating: 5 | Last Review Date: 2024-05-12",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 54,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 55 from hr_data.csv: Employee Id: FINEMP1054 | Full Name: Ishaan Singh | Role: Data Scientist | Department: Data | Email: ishaan.singh@fintechco.com | Location: Delhi | Date Of Birth: 1975-05-28 | Date Of Joining: 2019-10-12 | Manager Id: FINEMP1004 | Salary: 1675521.46 | Leave Balance: 21 | Leaves Taken: 4 | Attendance Pct: 84.17 | Performance Rating: 1 | Last Review Date: 2024-06-21",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 55,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 56 from hr_data.csv: Employee Id: FINEMP1055 | Full Name: Aditya Saxena | Role: HR Manager | Department: HR | Email: aditya.saxena@fintechco.com | Location: Ahmedabad | Date Of Birth: 1981-08-27 | Date Of Joining: 2024-09-30 | Manager Id: FINEMP1009 | Salary: 745459.27 | Leave Balance: 11 | Leaves Taken: 2 | Attendance Pct: 91.63 | Performance Rating: 1 | Last Review Date: 2024-03-07",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 56,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 57 from hr_data.csv: Employee Id: FINEMP1056 | Full Name: Saanvi Bhat | Role: UX Designer | Department: Design | Email: saanvi.bhat@fintechco.com | Location: Delhi | Date Of Birth: 1980-10-25 | Date Of Joining: 2018-08-15 | Manager Id: FINEMP1004 | Salary: 685364.51 | Leave Balance: 2 | Leaves Taken: 1 | Attendance Pct: 99.67 | Performance Rating: 2 | Last Review Date: 2024-06-24",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 57,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 58 from hr_data.csv: Employee Id: FINEMP1057 | Full Name: Aditya Kapoor | Role: Marketing Manager | Department: Marketing | Email: aditya.kapoor@fintechco.com | Location: Lucknow | Date Of Birth: 1979-10-19 | Date Of Joining: 2022-04-22 | Manager Id: FINEMP1006 | Salary: 1641119.13 | Leave Balance: 10 | Leaves Taken: 1 | Attendance Pct: 92.5 | Performance Rating: 2 | Last Review Date: 2024-06-07",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 58,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 59 from hr_data.csv: Employee Id: FINEMP1058 | Full Name: Avni Chopra | Role: Financial Analyst | Department: Finance | Email: avni.chopra@fintechco.com | Location: Hyderabad | Date Of Birth: 1990-07-25 | Date Of Joining: 2019-09-03 | Manager Id: FINEMP1006 | Salary: 1098952.83 | Leave Balance: 8 | Leaves Taken: 3 | Attendance Pct: 96.31 | Performance Rating: 5 | Last Review Date: 2025-01-31",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 59,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 60 from hr_data.csv: Employee Id: FINEMP1059 | Full Name: Saanvi Malhotra | Role: Customer Support | Department: Operations | Email: saanvi.malhotra@fintechco.com | Location: Lucknow | Date Of Birth: 1995-05-31 | Date Of Joining: 2018-08-30 | Manager Id: FINEMP1006 | Salary: 1430154.39 | Leave Balance: 12 | Leaves Taken: 12 | Attendance Pct: 93.02 | Performance Rating: 2 | Last Review Date: 2025-04-25",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 60,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 61 from hr_data.csv: Employee Id: FINEMP1060 | Full Name: Arjun Mehta | Role: Sales Manager | Department: Sales | Email: arjun.mehta@fintechco.com | Location: Bengaluru | Date Of Birth: 1985-08-27 | Date Of Joining: 2020-11-05 | Manager Id: FINEMP1007 | Salary: 1258070.34 | Leave Balance: 6 | Leaves Taken: 0 | Attendance Pct: 98.75 | Performance Rating: 4 | Last Review Date: 2024-09-21",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 61,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 62 from hr_data.csv: Employee Id: FINEMP1061 | Full Name: Vivaan Chowdhury | Role: Blockchain Developer | Department: Technology | Email: vivaan.chowdhury@fintechco.com | Location: Jaipur | Date Of Birth: 1982-09-21 | Date Of Joining: 2020-03-01 | Manager Id: FINEMP1008 | Salary: 1349620.28 | Leave Balance: 9 | Leaves Taken: 0 | Attendance Pct: 81.37 | Performance Rating: 3 | Last Review Date: 2024-01-19",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 62,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 63 from hr_data.csv: Employee Id: FINEMP1062 | Full Name: Ananya Iyer | Role: Product Manager | Department: Product | Email: ananya.iyer@fintechco.com | Location: Chennai | Date Of Birth: 1982-07-13 | Date Of Joining: 2019-08-23 | Manager Id: FINEMP1007 | Salary: 1641718.19 | Leave Balance: 17 | Leaves Taken: 7 | Attendance Pct: 96.07 | Performance Rating: 1 | Last Review Date: 2025-03-09",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 63,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 64 from hr_data.csv: Employee Id: FINEMP1063 | Full Name: Aadhya Kapoor | Role: Risk Analyst | Department: Risk | Email: aadhya.kapoor@fintechco.com | Location: Jaipur | Date Of Birth: 1991-07-10 | Date Of Joining: 2021-10-27 | Manager Id: FINEMP1004 | Salary: 1833641.2 | Leave Balance: 8 | Leaves Taken: 1 | Attendance Pct: 85.81 | Performance Rating: 2 | Last Review Date: 2024-06-29",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 64,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 65 from hr_data.csv: Employee Id: FINEMP1064 | Full Name: Saanvi Nair | Role: Risk Analyst | Department: Risk | Email: saanvi.nair@fintechco.com | Location: Lucknow | Date Of Birth: 1982-09-11 | Date Of Joining: 2021-05-12 | Manager Id: FINEMP1004 | Salary: 1809813.11 | Leave Balance: 0 | Leaves Taken: 0 | Attendance Pct: 83.64 | Performance Rating: 2 | Last Review Date: 2024-05-17",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 65,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 66 from hr_data.csv: Employee Id: FINEMP1065 | Full Name: Myra Garg | Role: Blockchain Developer | Department: Technology | Email: myra.garg@fintechco.com | Location: Lucknow | Date Of Birth: 1989-05-09 | Date Of Joining: 2019-03-28 | Manager Id: FINEMP1004 | Salary: 1947873.28 | Leave Balance: 6 | Leaves Taken: 2 | Attendance Pct: 81.24 | Performance Rating: 2 | Last Review Date: 2024-10-03",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 66,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 67 from hr_data.csv: Employee Id: FINEMP1066 | Full Name: Diya Iyer | Role: Sales Manager | Department: Sales | Email: diya.iyer@fintechco.com | Location: Jaipur | Date Of Birth: 1977-05-24 | Date Of Joining: 2020-12-19 | Manager Id: FINEMP1008 | Salary: 1333935.56 | Leave Balance: 24 | Leaves Taken: 10 | Attendance Pct: 91.78 | Performance Rating: 1 | Last Review Date: 2025-01-09",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 67,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 68 from hr_data.csv: Employee Id: FINEMP1067 | Full Name: Shaurya Chopra | Role: Compliance Officer | Department: Compliance | Email: shaurya.chopra@fintechco.com | Location: Lucknow | Date Of Birth: 1998-03-26 | Date Of Joining: 2021-10-06 | Manager Id: FINEMP1001 | Salary: 368244.88 | Leave Balance: 0 | Leaves Taken: 0 | Attendance Pct: 80.02 | Performance Rating: 3 | Last Review Date: 2024-05-01",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 68,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 69 from hr_data.csv: Employee Id: FINEMP1068 | Full Name: Shaurya Singh | Role: Data Scientist | Department: Data | Email: shaurya.singh@fintechco.com | Location: Jaipur | Date Of Birth: 1979-05-02 | Date Of Joining: 2024-02-23 | Manager Id: FINEMP1002 | Salary: 1803057.99 | Leave Balance: 6 | Leaves Taken: 0 | Attendance Pct: 81.1 | Performance Rating: 3 | Last Review Date: 2024-11-14",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 69,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 70 from hr_data.csv: Employee Id: FINEMP1069 | Full Name: Vivaan Saxena | Role: Risk Analyst | Department: Risk | Email: vivaan.saxena@fintechco.com | Location: Lucknow | Date Of Birth: 1996-07-25 | Date Of Joining: 2018-04-21 | Manager Id: FINEMP1003 | Salary: 1596298.88 | Leave Balance: 21 | Leaves Taken: 12 | Attendance Pct: 96.61 | Performance Rating: 4 | Last Review Date: 2024-09-28",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 70,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 71 from hr_data.csv: Employee Id: FINEMP1070 | Full Name: Saanvi Banerjee | Role: Credit Officer | Department: Finance | Email: saanvi.banerjee@fintechco.com | Location: Pune | Date Of Birth: 1978-10-20 | Date Of Joining: 2020-12-24 | Manager Id: FINEMP1000 | Salary: 1872784.84 | Leave Balance: 17 | Leaves Taken: 6 | Attendance Pct: 95.36 | Performance Rating: 2 | Last Review Date: 2024-02-04",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 71,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 72 from hr_data.csv: Employee Id: FINEMP1071 | Full Name: Vivaan Verma | Role: Credit Officer | Department: Finance | Email: vivaan.verma@fintechco.com | Location: Bengaluru | Date Of Birth: 1986-04-27 | Date Of Joining: 2019-03-21 | Manager Id: FINEMP1008 | Salary: 1643988.07 | Leave Balance: 0 | Leaves Taken: 0 | Attendance Pct: 98.33 | Performance Rating: 2 | Last Review Date: 2024-10-15",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 72,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 73 from hr_data.csv: Employee Id: FINEMP1072 | Full Name: Saanvi Gupta | Role: QA Engineer | Department: Quality Assurance | Email: saanvi.gupta@fintechco.com | Location: Bengaluru | Date Of Birth: 1998-08-31 | Date Of Joining: 2019-11-08 | Manager Id: FINEMP1003 | Salary: 1333187.28 | Leave Balance: 15 | Leaves Taken: 1 | Attendance Pct: 97.66 | Performance Rating: 3 | Last Review Date: 2024-07-14",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 73,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 74 from hr_data.csv: Employee Id: FINEMP1073 | Full Name: Diya Nair | Role: Relationship Manager | Department: Sales | Email: diya.nair@fintechco.com | Location: Delhi | Date Of Birth: 1988-11-24 | Date Of Joining: 2024-08-22 | Manager Id: FINEMP1004 | Salary: 1416536.32 | Leave Balance: 0 | Leaves Taken: 0 | Attendance Pct: 95.13 | Performance Rating: 5 | Last Review Date: 2025-01-29",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 74,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 75 from hr_data.csv: Employee Id: FINEMP1074 | Full Name: Vihaan Chopra | Role: Relationship Manager | Department: Sales | Email: vihaan.chopra@fintechco.com | Location: Mumbai | Date Of Birth: 1996-03-28 | Date Of Joining: 2024-09-10 | Manager Id: FINEMP1005 | Salary: 1938308.68 | Leave Balance: 6 | Leaves Taken: 5 | Attendance Pct: 92.42 | Performance Rating: 3 | Last Review Date: 2025-04-12",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 75,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 76 from hr_data.csv: Employee Id: FINEMP1075 | Full Name: Ananya Khan | Role: QA Engineer | Department: Quality Assurance | Email: ananya.khan@fintechco.com | Location: Mumbai | Date Of Birth: 1994-03-30 | Date Of Joining: 2019-05-14 | Manager Id: FINEMP1009 | Salary: 687174.91 | Leave Balance: 6 | Leaves Taken: 4 | Attendance Pct: 87.01 | Performance Rating: 5 | Last Review Date: 2025-04-27",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 76,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 77 from hr_data.csv: Employee Id: FINEMP1076 | Full Name: Avni Chowdhury | Role: Credit Officer | Department: Finance | Email: avni.chowdhury@fintechco.com | Location: Delhi | Date Of Birth: 1994-03-28 | Date Of Joining: 2022-01-25 | Manager Id: FINEMP1008 | Salary: 589221.29 | Leave Balance: 27 | Leaves Taken: 26 | Attendance Pct: 88.76 | Performance Rating: 4 | Last Review Date: 2024-02-25",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 77,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 78 from hr_data.csv: Employee Id: FINEMP1077 | Full Name: Krishna Nair | Role: UX Designer | Department: Design | Email: krishna.nair@fintechco.com | Location: Mumbai | Date Of Birth: 1995-08-16 | Date Of Joining: 2019-12-07 | Manager Id: FINEMP1004 | Salary: 1477253.1 | Leave Balance: 8 | Leaves Taken: 5 | Attendance Pct: 97.75 | Performance Rating: 1 | Last Review Date: 2024-08-06",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 78,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 79 from hr_data.csv: Employee Id: FINEMP1078 | Full Name: Prisha Chopra | Role: Data Analyst | Department: Data | Email: prisha.chopra@fintechco.com | Location: Lucknow | Date Of Birth: 1981-03-18 | Date Of Joining: 2023-08-01 | Manager Id: FINEMP1001 | Salary: 1438958.04 | Leave Balance: 24 | Leaves Taken: 1 | Attendance Pct: 90.49 | Performance Rating: 2 | Last Review Date: 2024-02-28",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 79,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 80 from hr_data.csv: Employee Id: FINEMP1079 | Full Name: Krishna Iyer | Role: Financial Analyst | Department: Finance | Email: krishna.iyer@fintechco.com | Location: Ahmedabad | Date Of Birth: 1984-02-29 | Date Of Joining: 2023-10-05 | Manager Id: FINEMP1000 | Salary: 1507078.74 | Leave Balance: 20 | Leaves Taken: 11 | Attendance Pct: 87.41 | Performance Rating: 3 | Last Review Date: 2024-01-22",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 80,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 81 from hr_data.csv: Employee Id: FINEMP1080 | Full Name: Avni Reddy | Role: Data Analyst | Department: Data | Email: avni.reddy@fintechco.com | Location: Pune | Date Of Birth: 1995-01-29 | Date Of Joining: 2021-02-24 | Manager Id: FINEMP1000 | Salary: 400948.72 | Leave Balance: 14 | Leaves Taken: 0 | Attendance Pct: 81.49 | Performance Rating: 5 | Last Review Date: 2024-12-08",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 81,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 82 from hr_data.csv: Employee Id: FINEMP1081 | Full Name: Sakshi Malhotra | Role: Credit Officer | Department: Finance | Email: sakshi.malhotra@fintechco.com | Location: Mumbai | Date Of Birth: 1997-06-09 | Date Of Joining: 2019-06-09 | Manager Id: FINEMP1004 | Salary: 1113984.52 | Leave Balance: 25 | Leaves Taken: 18 | Attendance Pct: 80.71 | Performance Rating: 3 | Last Review Date: 2024-07-26",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 82,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 83 from hr_data.csv: Employee Id: FINEMP1082 | Full Name: Vihaan Chowdhury | Role: Financial Analyst | Department: Finance | Email: vihaan.chowdhury@fintechco.com | Location: Hyderabad | Date Of Birth: 1998-06-24 | Date Of Joining: 2018-07-22 | Manager Id: FINEMP1005 | Salary: 1036719.56 | Leave Balance: 18 | Leaves Taken: 7 | Attendance Pct: 93.4 | Performance Rating: 2 | Last Review Date: 2024-01-21",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 83,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 84 from hr_data.csv: Employee Id: FINEMP1083 | Full Name: Krishna Malhotra | Role: Sales Manager | Department: Sales | Email: krishna.malhotra@fintechco.com | Location: Pune | Date Of Birth: 1976-08-20 | Date Of Joining: 2022-12-26 | Manager Id: FINEMP1001 | Salary: 1413177.7 | Leave Balance: 25 | Leaves Taken: 21 | Attendance Pct: 91.85 | Performance Rating: 1 | Last Review Date: 2024-01-21",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 84,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 85 from hr_data.csv: Employee Id: FINEMP1084 | Full Name: Saanvi Chowdhury | Role: Business Analyst | Department: Business | Email: saanvi.chowdhury@fintechco.com | Location: Pune | Date Of Birth: 1976-03-24 | Date Of Joining: 2023-06-22 | Manager Id: FINEMP1004 | Salary: 1982774.95 | Leave Balance: 5 | Leaves Taken: 4 | Attendance Pct: 99.17 | Performance Rating: 2 | Last Review Date: 2024-06-10",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 85,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 86 from hr_data.csv: Employee Id: FINEMP1085 | Full Name: Aadhya Mehta | Role: QA Engineer | Department: Quality Assurance | Email: aadhya.mehta@fintechco.com | Location: Kolkata | Date Of Birth: 1983-12-03 | Date Of Joining: 2021-10-11 | Manager Id: FINEMP1000 | Salary: 1026240.03 | Leave Balance: 6 | Leaves Taken: 6 | Attendance Pct: 92.28 | Performance Rating: 2 | Last Review Date: 2024-12-19",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 86,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 87 from hr_data.csv: Employee Id: FINEMP1086 | Full Name: Diya Iyer | Role: Data Analyst | Department: Data | Email: diya.iyer@fintechco.com | Location: Kolkata | Date Of Birth: 1989-09-24 | Date Of Joining: 2018-11-28 | Manager Id: FINEMP1006 | Salary: 1950772.9 | Leave Balance: 2 | Leaves Taken: 2 | Attendance Pct: 88.26 | Performance Rating: 5 | Last Review Date: 2024-03-21",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 87,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 88 from hr_data.csv: Employee Id: FINEMP1087 | Full Name: Avni Nair | Role: Relationship Manager | Department: Sales | Email: avni.nair@fintechco.com | Location: Chennai | Date Of Birth: 1999-08-05 | Date Of Joining: 2021-10-06 | Manager Id: FINEMP1008 | Salary: 1333720.85 | Leave Balance: 19 | Leaves Taken: 3 | Attendance Pct: 90.98 | Performance Rating: 2 | Last Review Date: 2024-05-16",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 88,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 89 from hr_data.csv: Employee Id: FINEMP1088 | Full Name: Avni Chowdhury | Role: Customer Support | Department: Operations | Email: avni.chowdhury@fintechco.com | Location: Delhi | Date Of Birth: 1989-05-18 | Date Of Joining: 2020-11-25 | Manager Id: FINEMP1005 | Salary: 614347.62 | Leave Balance: 15 | Leaves Taken: 0 | Attendance Pct: 98.8 | Performance Rating: 5 | Last Review Date: 2024-04-14",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 89,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 90 from hr_data.csv: Employee Id: FINEMP1089 | Full Name: Aarav Joshi | Role: Security Engineer | Department: Technology | Email: aarav.joshi@fintechco.com | Location: Lucknow | Date Of Birth: 1977-05-07 | Date Of Joining: 2021-03-01 | Manager Id: FINEMP1003 | Salary: 330010.27 | Leave Balance: 4 | Leaves Taken: 4 | Attendance Pct: 82.24 | Performance Rating: 1 | Last Review Date: 2024-10-29",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 90,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 91 from hr_data.csv: Employee Id: FINEMP1090 | Full Name: Arjun Chowdhury | Role: Software Engineer | Department: Technology | Email: arjun.chowdhury@fintechco.com | Location: Hyderabad | Date Of Birth: 1993-02-04 | Date Of Joining: 2022-07-30 | Manager Id: FINEMP1007 | Salary: 454938.59 | Leave Balance: 23 | Leaves Taken: 9 | Attendance Pct: 91.15 | Performance Rating: 1 | Last Review Date: 2024-09-26",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 91,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 92 from hr_data.csv: Employee Id: FINEMP1091 | Full Name: Diya Desai | Role: Compliance Officer | Department: Compliance | Email: diya.desai@fintechco.com | Location: Chennai | Date Of Birth: 1982-05-28 | Date Of Joining: 2022-03-23 | Manager Id: FINEMP1008 | Salary: 1262938.4 | Leave Balance: 19 | Leaves Taken: 3 | Attendance Pct: 86.4 | Performance Rating: 1 | Last Review Date: 2024-08-30",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 92,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 93 from hr_data.csv: Employee Id: FINEMP1092 | Full Name: Ananya Nair | Role: HR Manager | Department: HR | Email: ananya.nair@fintechco.com | Location: Hyderabad | Date Of Birth: 1997-11-12 | Date Of Joining: 2019-11-25 | Manager Id: FINEMP1003 | Salary: 512211.07 | Leave Balance: 4 | Leaves Taken: 4 | Attendance Pct: 85.19 | Performance Rating: 3 | Last Review Date: 2024-05-18",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 93,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 94 from hr_data.csv: Employee Id: FINEMP1093 | Full Name: Shaurya Sharma | Role: Product Manager | Department: Product | Email: shaurya.sharma@fintechco.com | Location: Mumbai | Date Of Birth: 1976-10-18 | Date Of Joining: 2024-07-28 | Manager Id: FINEMP1002 | Salary: 1325752.2 | Leave Balance: 12 | Leaves Taken: 9 | Attendance Pct: 93.73 | Performance Rating: 5 | Last Review Date: 2024-01-31",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 94,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 95 from hr_data.csv: Employee Id: FINEMP1094 | Full Name: Aarav Kapoor | Role: UX Designer | Department: Design | Email: aarav.kapoor@fintechco.com | Location: Lucknow | Date Of Birth: 1994-12-04 | Date Of Joining: 2023-06-29 | Manager Id: FINEMP1007 | Salary: 1373465.39 | Leave Balance: 24 | Leaves Taken: 2 | Attendance Pct: 91.59 | Performance Rating: 2 | Last Review Date: 2024-10-23",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 95,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 96 from hr_data.csv: Employee Id: FINEMP1095 | Full Name: Ananya Khan | Role: QA Engineer | Department: Quality Assurance | Email: ananya.khan@fintechco.com | Location: Delhi | Date Of Birth: 1997-04-09 | Date Of Joining: 2021-03-12 | Manager Id: FINEMP1008 | Salary: 305337.03 | Leave Balance: 18 | Leaves Taken: 4 | Attendance Pct: 88.06 | Performance Rating: 5 | Last Review Date: 2024-02-15",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 96,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 97 from hr_data.csv: Employee Id: FINEMP1096 | Full Name: Krishna Bhat | Role: Credit Officer | Department: Finance | Email: krishna.bhat@fintechco.com | Location: Delhi | Date Of Birth: 1983-07-25 | Date Of Joining: 2022-03-25 | Manager Id: FINEMP1003 | Salary: 807527.48 | Leave Balance: 8 | Leaves Taken: 6 | Attendance Pct: 97.67 | Performance Rating: 3 | Last Review Date: 2024-01-04",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 97,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 98 from hr_data.csv: Employee Id: FINEMP1097 | Full Name: Sakshi Kapoor | Role: Marketing Manager | Department: Marketing | Email: sakshi.kapoor@fintechco.com | Location: Bengaluru | Date Of Birth: 1995-09-14 | Date Of Joining: 2018-02-10 | Manager Id: FINEMP1000 | Salary: 1468652.84 | Leave Balance: 18 | Leaves Taken: 14 | Attendance Pct: 94.91 | Performance Rating: 2 | Last Review Date: 2024-05-14",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 98,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 99 from hr_data.csv: Employee Id: FINEMP1098 | Full Name: Arjun Patel | Role: Risk Analyst | Department: Risk | Email: arjun.patel@fintechco.com | Location: Jaipur | Date Of Birth: 1994-01-29 | Date Of Joining: 2018-11-26 | Manager Id: FINEMP1004 | Salary: 1521060.31 | Leave Balance: 19 | Leaves Taken: 9 | Attendance Pct: 92.26 | Performance Rating: 4 | Last Review Date: 2024-08-06",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 99,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  },
+  {
+    "page_content": "Record 100 from hr_data.csv: Employee Id: FINEMP1099 | Full Name: Shaurya Chowdhury | Role: DevOps Engineer | Department: Technology | Email: shaurya.chowdhury@fintechco.com | Location: Mumbai | Date Of Birth: 1996-11-20 | Date Of Joining: 2020-07-28 | Manager Id: FINEMP1008 | Salary: 586137.55 | Leave Balance: 12 | Leaves Taken: 3 | Attendance Pct: 95.52 | Performance Rating: 3 | Last Review Date: 2024-11-09",
+    "metadata": {
+      "source": "hr_data.csv",
+      "file_path": "/home/summit/Music/Chatbot-RBAC/backend/resources/data/hr/hr_data.csv",
+      "file_type": "csv",
+      "row_index": 100,
+      "role": "hr",
+      "chunk_id": 0
+    }
+  }
+]
