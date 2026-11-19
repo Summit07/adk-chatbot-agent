@@ -21,6 +21,7 @@ class GroqLlm(BaseLlm):
             r"llama-3.*",
             r"mixtral-.*",
             r"gemma2-.*",
+            r"qwen.*",
         ]
 
     async def generate_content_async(
