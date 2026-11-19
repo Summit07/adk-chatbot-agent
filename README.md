@@ -224,7 +224,7 @@ flowchart TD
 ### Full Monorepo Tree
 
 ```
-google-adk/
+adk-chatbot-agent/
 ├── frontend/                               # Next.js 16 App Router Frontend
 │   ├── app/
 │   │   ├── globals.css                     # Global styles, Tailwind base, and radiant gradient mesh
@@ -480,7 +480,7 @@ flowchart LR
 
 ```bash
 # Clone or navigate to the workspace
-cd /home/summit/Music/google-adk
+cd /home/summit/Music/adk-chatbot-agent
 
 # Copy environment variables for backend
 cp .env.example adk-backend/.env
@@ -506,7 +506,7 @@ VECTOR_DB_TYPE=chromadb
 ### Step 2: Start the Google ADK Backend
 
 ```bash
-cd /home/summit/Music/google-adk/adk-backend
+cd /home/summit/Music/adk-chatbot-agent/adk-backend
 
 # Install Python dependencies
 pip install -r requirements.txt
@@ -527,7 +527,7 @@ python run.py
 In a separate terminal:
 
 ```bash
-cd /home/summit/Music/google-adk/frontend
+cd /home/summit/Music/adk-chatbot-agent/frontend
 
 # Install dependencies
 npm install
