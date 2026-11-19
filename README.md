@@ -19,6 +19,7 @@ An enterprise-grade, end-to-end AI assistant platform featuring **Multi-Agent Or
 - [Role-Based Access Control (RBAC) Matrix](#-role-based-access-control-rbac-matrix)
 - [3-Way Switchable Vector Databases](#-3-way-switchable-vector-databases)
 - [Dual LLM Engine: Google Gemini & Groq LLaMA-3](#-dual-llm-engine-google-gemini--groq-llama-3)
+- [Enterprise Observability: Logging, Metrics & Tracing](#-enterprise-observability-logging-metrics--tracing)
 - [Local Setup & Getting Started](#-local-setup--getting-started)
 - [Interactive Swagger UI & API Endpoints](#-interactive-swagger-ui--api-endpoints)
 - [Pre-Seeded Demo Accounts](#-pre-seeded-demo-accounts)
@@ -467,6 +468,71 @@ flowchart LR
 
 ---
 
+## 📊 Enterprise Observability: Logging, Metrics & Tracing
+
+The platform implements the **Three Pillars of Observability** designed for mission-critical enterprise AI deployments:
+
+```mermaid
+flowchart TD
+    Req(["Incoming Client Request"]) --> ObsMW["ObservabilityMiddleware"]
+    
+    subgraph ObservabilityCore ["Enterprise Observability Suite"]
+        subgraph TracingPillar ["1. Distributed Tracing (OpenTelemetry)"]
+            RootSpan["Root HTTP Span (X-Trace-ID, X-Request-ID)"]
+            AuthSpan["auth.validate_jwt"]
+            RBACSpan["rbac.verify_scope"]
+            VectorSpan["vector.similarity_search (HNSW / Chroma / FAISS)"]
+            ADKSpan["adk.agent.{department_agent}"]
+            LLMSpan["llm.inference (Gemini / Groq LLaMA-3)"]
+            
+            RootSpan --> AuthSpan --> RBACSpan --> VectorSpan --> ADKSpan --> LLMSpan
+        end
+
+        subgraph MetricsPillar ["2. Real-Time Prometheus Metrics (/metrics)"]
+            HTTPCounters["http_requests_total & http_request_duration_seconds"]
+            AgentCounters["adk_agent_executions_total (partitioned by dept role)"]
+            RBACCounters["rbac_decisions_total (ALLOWED vs DENIED)"]
+            VectorCounters["vector_searches_total & vector_search_duration_seconds"]
+            SystemGauges["process_cpu_percent & process_resident_memory_bytes (psutil)"]
+        end
+
+        subgraph LoggingPillar ["3. Contextual Structured Logging"]
+            JSONFormat["Structured JSON Formatter & Colored Console"]
+            ContextVars["Correlation Context (trace_id, span_id, request_id, role, user)"]
+            LogRingBuffer["In-Memory Circular Buffer (1,000 recent events)"]
+        end
+    end
+
+    ObsMW --> TracingPillar
+    ObsMW --> MetricsPillar
+    ObsMW --> LoggingPillar
+    
+    ObservabilityCore --> FrontendDashboard["Next.js Observability Modal & Waterfall UI"]
+```
+
+### 1. Distributed Tracing (OpenTelemetry)
+- **Automatic Trace & Span Hierarchy**: Generates and correlates W3C TraceContext and `X-Trace-ID` headers across all asynchronous requests.
+- **Waterfall Visualization**: View execution breakdown from the FastAPI Gateway through Vector Similarity Search, Google ADK Supervisor routing, and LLM inference.
+- **Trace Inspection Endpoints**:
+  - `GET /observability/traces`: List recent requests with durations and status codes.
+  - `GET /observability/traces/{trace_id}`: Inspect full hierarchical span trees.
+
+### 2. Prometheus Metrics (`/metrics`)
+- **Prometheus Text Format**: Emits standard text exposition format directly at `/metrics` for scraping by Prometheus, Grafana Alloy, Datadog, or AWS CloudWatch.
+- **Tracked Telemetry**:
+  - `http_requests_total`: Labeled by `method`, `endpoint`, and `status`.
+  - `http_request_duration_seconds`: Histogram with standard latency buckets.
+  - `adk_agent_executions_total`: Labeled by `agent` and `role`.
+  - `rbac_decisions_total`: Labeled by `role`, `target_department`, and `decision` (`ALLOWED` vs `DENIED`).
+  - `vector_searches_total`: Labeled by `db_type` and `role`.
+  - `process_cpu_percent` & `process_resident_memory_bytes`: Real-time system gauges via `psutil`.
+
+### 3. Contextual Structured Logging
+- **Correlation IDs**: Every log record automatically injects the active `trace_id`, `span_id`, `request_id`, `user`, and `role`.
+- **Searchable Audit Stream**: Query in-memory logs via `GET /observability/logs` with level filtering (`INFO`, `WARNING`, `ERROR`) and keyword search.
+
+---
+
 ## 🚀 Local Setup & Getting Started
 
 ### Prerequisites
@@ -588,6 +654,16 @@ All endpoints are available both under `/api/v1/...` and directly at root `/...`
 |---|---|---|
 | `GET` | `/health` | Heartbeat health check |
 | `GET` | `/info` | Runtime system info, active models (Gemini & Groq), vector DB, and paths |
+
+### 📊 Observability, Metrics & Distributed Tracing
+| Method | Endpoint | Description | Query / Form Params |
+|---|---|---|---|
+| `GET` | `/metrics` | Prometheus standard text exposition metrics | None |
+| `GET` | `/observability/metrics` | Real-time JSON telemetry (requests, avg latency, error rate, ADK turns, RBAC decisions, CPU, RAM) | None |
+| `GET` | `/observability/traces` | Recent distributed traces list | `limit`, `min_duration_ms`, `has_error` |
+| `GET` | `/observability/traces/{trace_id}` | Detailed trace waterfall span tree and metadata | Path: `trace_id` |
+| `GET` | `/observability/logs` | Structured logs stream with correlation IDs | `limit`, `level`, `trace_id`, `search` |
+| `POST` | `/observability/clear` | Clear in-memory trace waterfall history and log buffers | None |
 
 ---
 

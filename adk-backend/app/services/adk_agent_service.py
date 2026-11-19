@@ -13,6 +13,7 @@ from app.services.vector_service import vector_service
 from app.services.memory_service import memory_service
 from app.services.llm_service import llm_service
 from app.schemas.chat import DocumentSource, ChatResponse
+from app.observability import trace_span, metrics, obs_logger
 
 
 class ADKAgentService:
@@ -164,34 +165,63 @@ Conversation History:
         # 7. Execute via Google ADK Runner (with fallback)
         answer: Optional[str] = None
         has_api_key = bool(settings.active_api_key)
+        agent_start_t = time.time()
 
-        if has_api_key:
-            try:
-                user_msg = types.Content(
-                    role="user",
-                    parts=[types.Part.from_text(text=user_prompt)]
-                )
-                async for event in runner.run_async(
-                    user_id=user_id,
-                    session_id=session_id,
-                    new_message=user_msg
+        with trace_span(
+            f"adk.agent.{agent.name}",
+            attributes={
+                "adk.agent_name": agent.name,
+                "adk.role": clean_role,
+                "adk.session_id": session_id,
+                "adk.has_api_key": has_api_key,
+                "adk.model": settings.active_llm_model,
+            }
+        ) as agent_span:
+            if has_api_key:
+                try:
+                    with trace_span(f"adk.runner.run_async", {"adk.model": settings.GEMINI_MODEL}):
+                        user_msg = types.Content(
+                            role="user",
+                            parts=[types.Part.from_text(text=user_prompt)]
+                        )
+                        async for event in runner.run_async(
+                            user_id=user_id,
+                            session_id=session_id,
+                            new_message=user_msg
+                        ):
+                            if event.is_final_response() and event.content and event.content.parts:
+                                # Extract aggregated text from parts
+                                text_parts = [p.text for p in event.content.parts if hasattr(p, "text") and p.text]
+                                if text_parts:
+                                    answer = "\n".join(text_parts).strip()
+                                    break
+                except Exception as adk_exc:
+                    obs_logger.warning(
+                        f"Google ADK runner execution encountered: {adk_exc}. Falling back to grounded model generation.",
+                        extra={"error": str(adk_exc), "agent": agent.name}
+                    )
+
+            # If ADK direct runner did not yield an answer (e.g. no key or offline)
+            if not answer:
+                with trace_span(
+                    f"llm.grounded_generation",
+                    attributes={"model": settings.active_llm_model, "mode": "offline_or_fallback"}
                 ):
-                    if event.is_final_response() and event.content and event.content.parts:
-                        # Extract aggregated text from parts
-                        text_parts = [p.text for p in event.content.parts if hasattr(p, "text") and p.text]
-                        if text_parts:
-                            answer = "\n".join(text_parts).strip()
-                            break
-            except Exception as adk_exc:
-                print(f"⚠️ Google ADK runner execution encountered: {adk_exc}. Falling back to grounded model generation.")
-
-        # If ADK direct runner did not yield an answer (e.g. no key or offline)
-        if not answer:
-            system_prompt = f"""You are {agent.name} created with the Google Agent Development Kit (ADK).
+                    system_prompt = f"""You are {agent.name} created with the Google Agent Development Kit (ADK).
 Strictly answer based ONLY on the provided <context> for role {clean_role}.
 If information is missing, refuse: "Access denied. This information is restricted outside your {clean_role} access."
 """
-            answer = llm_service.generate(system_prompt=system_prompt, user_prompt=user_prompt)
+                    answer = llm_service.generate(system_prompt=system_prompt, user_prompt=user_prompt)
+
+            agent_duration = time.time() - agent_start_t
+            agent_span.attributes["adk.duration_ms"] = round(agent_duration * 1000, 2)
+            agent_span.attributes["adk.answer_length"] = len(answer or "")
+            metrics.record_adk_agent_execution(
+                agent_name=agent.name,
+                role=clean_role,
+                status="success" if answer else "empty",
+                duration_sec=agent_duration
+            )
 
         # 8. Record turn in memory
         memory_service.add_turn(mem_key, query, answer)

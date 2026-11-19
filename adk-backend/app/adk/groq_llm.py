@@ -1,10 +1,12 @@
 import os
+import time
 import httpx
 from typing import AsyncGenerator
 from google.adk.models.base_llm import BaseLlm
 from google.adk.models import LLMRegistry, LlmRequest, LlmResponse
 from google.genai import types
 from app.core.config import settings
+from app.observability import trace_span, metrics
 
 
 class GroqLlm(BaseLlm):
@@ -64,12 +66,25 @@ class GroqLlm(BaseLlm):
             "max_tokens": 800
         }
 
-        async with httpx.AsyncClient(timeout=30.0) as client:
-            resp = await client.post(url, json=payload, headers=headers)
-            if resp.status_code != 200:
-                raise RuntimeError(f"Groq API returned error ({resp.status_code}): {resp.text}")
-            data = resp.json()
-            reply_text = data["choices"][0]["message"]["content"]
+        start_t = time.time()
+        with trace_span("llm.adk_groq_llama3", {"model": model_name, "provider": "groq"}) as span:
+            async with httpx.AsyncClient(timeout=30.0) as client:
+                resp = await client.post(url, json=payload, headers=headers)
+                if resp.status_code != 200:
+                    raise RuntimeError(f"Groq API returned error ({resp.status_code}): {resp.text}")
+                data = resp.json()
+                reply_text = data["choices"][0]["message"]["content"]
+
+            duration = time.time() - start_t
+            span.attributes["llm.latency_ms"] = round(duration * 1000, 2)
+            span.attributes["llm.reply_chars"] = len(reply_text)
+            metrics.record_llm_call(
+                model=model_name,
+                provider="groq",
+                status="success",
+                duration_sec=duration,
+                char_count=len(reply_text)
+            )
 
         content = types.Content(
             role="model",

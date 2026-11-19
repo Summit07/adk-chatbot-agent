@@ -11,6 +11,7 @@ from app.core.config import settings
 from app.core.postgres import get_db_cursor, get_dict_cursor
 from app.services.document_loader import DocumentLoader, TextSplitter, Document
 from app.schemas.vector import RoleVectorStatus, BuildVectorsResponse, VectorStoreStatusResponse
+from app.observability import trace_span, metrics, obs_logger
 
 
 class EmbeddingManager:
@@ -644,20 +645,48 @@ class VectorService:
     ) -> List[Tuple[Dict[str, Any], float]]:
         """
         Retrieves relevant document chunks from the active vector store (Postgres, ChromaDB, or FAISS).
+        Instrumented with distributed tracing span and Prometheus metrics.
         """
         role = role.lower().strip()
         data_roles = settings.ROLE_DATA_MAPPING.get(role, [role])
         store = self.active_store
+        t_start = time.time()
 
-        q_emb = EmbeddingManager.encode([query])[0]
-        all_matches: List[Tuple[Dict[str, Any], float]] = []
+        with trace_span(
+            f"vector.similarity_search",
+            attributes={
+                "vector.db_type": store.db_type,
+                "vector.role": role,
+                "vector.data_roles": ",".join(data_roles),
+                "vector.top_k": top_k,
+                "vector.query_length": len(query),
+            }
+        ) as span:
+            with trace_span("vector.sentence_transformer_encode"):
+                q_emb = EmbeddingManager.encode([query])[0]
 
-        for data_role in data_roles:
-            matches = store.search(role=data_role, query_emb=q_emb, top_k=top_k)
-            all_matches.extend(matches)
+            all_matches: List[Tuple[Dict[str, Any], float]] = []
 
-        all_matches.sort(key=lambda x: x[1], reverse=True)
-        return all_matches[:top_k]
+            for data_role in data_roles:
+                matches = store.search(role=data_role, query_emb=q_emb, top_k=top_k)
+                all_matches.extend(matches)
+
+            all_matches.sort(key=lambda x: x[1], reverse=True)
+            result = all_matches[:top_k]
+
+            elapsed_sec = time.time() - t_start
+            metrics.record_vector_search(db_type=store.db_type, role=role, duration_sec=elapsed_sec)
+
+            span.attributes["vector.matches_found"] = len(result)
+            if result:
+                span.attributes["vector.top_similarity_score"] = round(float(result[0][1]), 4)
+
+            obs_logger.debug(
+                f"Vector retrieval completed: {len(result)} matches for role '{role}' in {round(elapsed_sec*1000, 2)}ms ({store.db_type})",
+                extra={"role": role, "db_type": store.db_type, "matches": len(result)}
+            )
+
+            return result
 
     def index_role_documents(self, role: str) -> int:
         """

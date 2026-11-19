@@ -22,6 +22,7 @@ import { AuthModal } from "@/components/AuthModal";
 import { VectorDbModal } from "@/components/VectorDbModal";
 import { RolePermissionsModal, ROLES_CONFIG } from "@/components/RolePermissionsModal";
 import { DocumentUploadModal } from "@/components/DocumentUploadModal";
+import { ObservabilityModal } from "@/components/ObservabilityModal";
 import { api, UserSession, VectorStatusResponse, SystemInfo } from "@/lib/api";
 
 export default function Home() {
@@ -36,6 +37,7 @@ export default function Home() {
   const [vectorModalOpen, setVectorModalOpen] = useState(false);
   const [roleModalOpen, setRoleModalOpen] = useState(false);
   const [uploadModalOpen, setUploadModalOpen] = useState(false);
+  const [observabilityModalOpen, setObservabilityModalOpen] = useState(false);
 
   // Load backend status on mount
   const refreshStatus = async () => {
@@ -96,6 +98,7 @@ export default function Home() {
         onOpenVectorModal={() => setVectorModalOpen(true)}
         onOpenRoleModal={() => setRoleModalOpen(true)}
         onOpenUploadModal={() => setUploadModalOpen(true)}
+        onOpenObservability={() => setObservabilityModalOpen(true)}
       />
 
       {/* Main Container */}
@@ -380,6 +383,10 @@ export default function Home() {
         currentRole={selectedRole}
         onOpenAuth={() => setAuthModalOpen(true)}
         onUploadSuccess={refreshStatus}
+      />
+      <ObservabilityModal
+        isOpen={observabilityModalOpen}
+        onClose={() => setObservabilityModalOpen(false)}
       />
     </div>
   );

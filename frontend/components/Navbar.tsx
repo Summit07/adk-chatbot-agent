@@ -28,6 +28,7 @@ interface NavbarProps {
   onOpenVectorModal: () => void;
   onOpenRoleModal: () => void;
   onOpenUploadModal: () => void;
+  onOpenObservability: () => void;
 }
 
 const ROLES = [
@@ -50,6 +51,7 @@ export function Navbar({
   onOpenVectorModal,
   onOpenRoleModal,
   onOpenUploadModal,
+  onOpenObservability,
 }: NavbarProps) {
   const [roleDropdownOpen, setRoleDropdownOpen] = useState(false);
   const activeDb = vectorStatus?.active_vector_db || "postgres";
@@ -121,6 +123,19 @@ export function Navbar({
           >
             <UploadCloud className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" />
             <span>Upload Docs</span>
+          </button>
+
+          {/* Observability & Telemetry Center */}
+          <button
+            onClick={onOpenObservability}
+            title="Open Observability, Distributed Tracing & Metrics Dashboard"
+            className="flex items-center gap-1.5 rounded-xl border border-cyan-500/30 bg-cyan-50/60 px-3 py-1.5 text-xs font-semibold text-cyan-800 shadow-sm backdrop-blur-md transition-all hover:bg-cyan-100/80 hover:border-cyan-500 dark:border-cyan-900/50 dark:bg-cyan-950/40 dark:text-cyan-300 dark:hover:bg-cyan-950/70"
+          >
+            <Activity className="h-3.5 w-3.5 text-cyan-600 dark:text-cyan-400 animate-pulse" />
+            <span>Telemetry</span>
+            <span className="rounded-full bg-cyan-200/60 dark:bg-cyan-900/60 px-1.5 py-0.2 text-[9px] font-bold text-cyan-700 dark:text-cyan-300">
+              Live
+            </span>
           </button>
 
           {/* Swagger UI link */}
