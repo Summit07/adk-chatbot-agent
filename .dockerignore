@@ -1,0 +1,11 @@
+.git
+.gitignore
+*.log
+.DS_Store
+node_modules
+.next
+venv
+.venv
+__pycache__
+*.pyc
+*.tsbuildinfo

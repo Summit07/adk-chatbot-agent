@@ -1,0 +1,166 @@
+services:
+  # ============================================================================
+  # 1. PostgreSQL with pgvector Extension (Primary DB & Vector Engine)
+  # ============================================================================
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: adk-postgres
+    restart: unless-stopped
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-postgres}
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-password}
+      PGDATA: /var/lib/postgresql/data/pgdata
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-postgres} -d ${POSTGRES_DB:-postgres}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    networks:
+      - chatbot_network
+
+  # ============================================================================
+  # 2. Redis (In-Memory Store & Sliding Window Rate Limiter)
+  # ============================================================================
+  redis:
+    image: redis:7-alpine
+    container_name: adk-redis
+    restart: unless-stopped
+    ports:
+      - "${REDIS_PORT:-6379}:6379"
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+      start_period: 5s
+    networks:
+      - chatbot_network
+
+  # ============================================================================
+  # 3. Google ADK FastAPI Backend (Multi-Agent RAG Orchestrator)
+  # ============================================================================
+  backend:
+    build:
+      context: ./adk-backend
+      dockerfile: Dockerfile
+    container_name: adk-backend
+    restart: unless-stopped
+    ports:
+      - "${BACKEND_PORT:-8000}:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    env_file:
+      - path: ./.env
+        required: false
+      - path: ./adk-backend/.env
+        required: false
+    environment:
+      - HOST=${HOST:-0.0.0.0}
+      - PORT=${PORT:-8000}
+      - SECRET_KEY=${SECRET_KEY:-supersecretkey_chatbot_enterprise_rbac_2026}
+      - ALGORITHM=${ALGORITHM:-HS256}
+      - ACCESS_TOKEN_EXPIRE_MINUTES=${ACCESS_TOKEN_EXPIRE_MINUTES:-60}
+      - GROQ_API_KEY=${GROQ_API_KEY}
+      - GROQ_MODEL=${GROQ_MODEL:-qwen/qwen3.8-27b}
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY}
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - GEMINI_MODEL=${GEMINI_MODEL:-gemini-2.5-flash-lite}
+      - ADK_APP_NAME=${ADK_APP_NAME:-itcellbot_adk}
+      - POSTGRES_HOST=postgres
+      - POSTGRES_PORT=5432
+      - POSTGRES_DB=${POSTGRES_DB:-postgres}
+      - POSTGRES_USER=${POSTGRES_USER:-postgres}
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD:-password}
+      - DATABASE_URL=${DATABASE_URL:-postgresql://postgres:password@postgres:5432/postgres}
+      - USER_DB_TYPE=${USER_DB_TYPE:-postgres}
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+      - REDIS_DB=${REDIS_DB:-0}
+      - RATE_LIMIT_ENABLED=${RATE_LIMIT_ENABLED:-true}
+      - AUTH_RATE_LIMIT_PER_SEC=${AUTH_RATE_LIMIT_PER_SEC:-3}
+      - AUTH_BAN_DURATION_SEC=${AUTH_BAN_DURATION_SEC:-3600}
+      - GENERAL_RATE_LIMIT_PER_SEC=${GENERAL_RATE_LIMIT_PER_SEC:-5}
+      - GENERAL_RATE_LIMIT_PER_MIN=${GENERAL_RATE_LIMIT_PER_MIN:-250}
+      - GENERAL_BAN_DURATION_SEC=${GENERAL_BAN_DURATION_SEC:-1800}
+      - VECTOR_DB_TYPE=${VECTOR_DB_TYPE:-chromadb}
+      - DATA_DIR=${DATA_DIR:-/app/resources/data}
+      - DB_FILE=${DB_FILE:-/app/data/users.json}
+      - CHROMA_PERSIST_DIRECTORY=${CHROMA_PERSIST_DIRECTORY:-/app/chroma_db}
+      - FAISS_PERSIST_DIRECTORY=${FAISS_PERSIST_DIRECTORY:-/app/faiss_vectors}
+    volumes:
+      - backend_data:/app/data
+      - backend_chroma:/app/chroma_db
+      - backend_faiss:/app/faiss_vectors
+    healthcheck:
+      test: ["CMD-SHELL", "python3 -c \"import urllib.request; urllib.request.urlopen('http://localhost:8000/health')\" || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+    networks:
+      - chatbot_network
+
+  # ============================================================================
+  # 4. Next.js 16 (React 19) Frontend Application
+  # ============================================================================
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8000}
+    container_name: adk-frontend
+    restart: unless-stopped
+    ports:
+      - "${FRONTEND_PORT:-3000}:3000"
+    depends_on:
+      backend:
+        condition: service_healthy
+    environment:
+      - NODE_ENV=production
+      - PORT=${FRONTEND_PORT:-3000}
+      - HOSTNAME=0.0.0.0
+      - NEXT_PUBLIC_API_URL=${NEXT_PUBLIC_API_URL:-http://localhost:8000}
+    healthcheck:
+      test: ["CMD-SHELL", "wget --no-verbose --tries=1 --spider http://localhost:3000/ || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+    networks:
+      - chatbot_network
+
+# ==============================================================================
+# Isolated Network Bridge
+# ==============================================================================
+networks:
+  chatbot_network:
+    driver: bridge
+    name: adk_chatbot_network
+
+# ==============================================================================
+# Persistent Named Volumes (Ensures zero data loss across container lifecycle)
+# ==============================================================================
+volumes:
+  postgres_data:
+    name: adk_postgres_data
+  redis_data:
+    name: adk_redis_data
+  backend_data:
+    name: adk_backend_data
+  backend_chroma:
+    name: adk_backend_chroma
+  backend_faiss:
+    name: adk_backend_faiss

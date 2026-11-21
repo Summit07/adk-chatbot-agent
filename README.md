@@ -583,6 +583,53 @@ flowchart TD
 
 ## 🚀 Local Setup & Getting Started
 
+### ⚡ One-Go Launch with Docker Compose (Recommended)
+
+Launch the entire stack — **PostgreSQL (pgvector)**, **Redis (Rate Limiter)**, **Google ADK FastAPI Backend**, and **Next.js 16 Frontend** — with a single command:
+
+```bash
+# 1. Clone or navigate to the workspace
+cd /home/summit/Music/adk-chatbot-agent
+
+# 2. (Optional) Configure API keys in adk-backend/.env
+cp .env.example adk-backend/.env
+
+# 3. Launch the full platform in one go
+docker compose up -d --build
+```
+
+#### Health-Checked Startup Sequence
+Docker Compose enforces strict dependency health checks:
+1. `postgres` (pgvector 16) starts and reaches healthy status (`pg_isready`).
+2. `redis` (v7 Alpine) starts and reaches healthy status (`redis-cli ping`).
+3. `backend` starts only after `postgres` and `redis` are healthy, initializes DB tables, seeds accounts, and verifies `/health`.
+4. `frontend` starts only after `backend` is healthy and listening on port 8000.
+
+#### Useful Docker Commands
+```bash
+# View real-time aggregated logs across all 4 services
+docker compose logs -f
+
+# Check health and container status
+docker compose ps
+
+# Graceful shutdown (preserves all user info and vector volumes)
+docker compose down
+
+# Full reset (erases persistent volumes)
+docker compose down -v
+```
+
+* **Frontend Web UI**: [http://localhost:3000](http://localhost:3000)
+* **Backend API & Swagger Docs**: [http://localhost:8000/docs](http://localhost:8000/docs)
+* **Prometheus Telemetry**: [http://localhost:8000/metrics](http://localhost:8000/metrics)
+* **PostgreSQL pgvector**: `localhost:5432` (`postgres` / `password`)
+* **Redis**: `localhost:6379`
+
+---
+
+### 💻 Manual Local Setup (Without Docker)
+
 ### Prerequisites
 - **Python**: 3.10+ (Python 3.12 recommended)
 - **Node.js**: 18.x or 20.x+
