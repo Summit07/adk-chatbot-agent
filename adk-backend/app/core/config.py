@@ -97,6 +97,23 @@ and **Retrieval-Augmented Generation (RAG)** with switchable 3-way vector stores
     POSTGRES_PASSWORD: str = os.getenv("POSTGRES_PASSWORD", "password")
     DATABASE_URL: Optional[str] = os.getenv("DATABASE_URL", None)
 
+    # Redis & Rate Limiting Configuration
+    REDIS_HOST: str = os.getenv("REDIS_HOST", "127.0.0.1")
+    REDIS_PORT: int = int(os.getenv("REDIS_PORT", "6379"))
+    REDIS_DB: int = int(os.getenv("REDIS_DB", "0"))
+    REDIS_PASSWORD: Optional[str] = os.getenv("REDIS_PASSWORD", None)
+    REDIS_URL: Optional[str] = os.getenv("REDIS_URL", None)
+
+    RATE_LIMIT_ENABLED: bool = os.getenv("RATE_LIMIT_ENABLED", "true").lower() in ("true", "1", "yes")
+    # Auth routes: 3 req/sec -> Ban for 1 hour (3600s)
+    AUTH_RATE_LIMIT_PER_SEC: int = int(os.getenv("AUTH_RATE_LIMIT_PER_SEC", "3"))
+    AUTH_BAN_DURATION_SEC: int = int(os.getenv("AUTH_BAN_DURATION_SEC", "3600"))
+
+    # Overall other routes: 5 req/sec burst limit and 250 req/min limit -> Ban for 30 minutes (1800s)
+    GENERAL_RATE_LIMIT_PER_SEC: int = int(os.getenv("GENERAL_RATE_LIMIT_PER_SEC", "5"))
+    GENERAL_RATE_LIMIT_PER_MIN: int = int(os.getenv("GENERAL_RATE_LIMIT_PER_MIN", "250"))
+    GENERAL_BAN_DURATION_SEC: int = int(os.getenv("GENERAL_BAN_DURATION_SEC", "1800"))
+
     # Vector Database Settings: Primary = postgres, Secondary = chromadb, Tertiary = faiss
     VECTOR_DB_TYPE: str = os.getenv("VECTOR_DB_TYPE", "chromadb").lower().strip()
     PRIMARY_VECTOR_DB: str = "postgres"

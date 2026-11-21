@@ -21,6 +21,9 @@ bcrypt>=4.1.0
 psycopg2-binary>=2.9.9
 pgvector>=0.2.5
 
+# Redis In-Memory Store & Rate Limiting
+redis>=5.0.0
+
 # Vector Embeddings & Math Operations
 sentence-transformers>=2.7.0
 numpy>=1.26.0

@@ -155,6 +155,20 @@ class MetricsCollector:
             "Total RBAC access validation decisions by user role, target scope, and decision"
         )
 
+        # 6. Redis Rate Limiting & Ban Metrics
+        self.rate_limit_exceeded_total = Counter(
+            "rate_limit_exceeded_total",
+            "Total rate limit exceed events partitioned by route type and client"
+        )
+        self.rate_limit_bans_total = Counter(
+            "rate_limit_bans_total",
+            "Total ban events triggered partitioned by route type and duration seconds"
+        )
+        self.rate_limit_banned_requests_total = Counter(
+            "rate_limit_banned_requests_total",
+            "Total requests blocked because client is actively banned"
+        )
+
     # -------------------------------------------------------------------------
     # Helper Recording Methods
     # -------------------------------------------------------------------------
@@ -196,6 +210,15 @@ class MetricsCollector:
             target_department=target_department.lower().strip(),
             decision=decision.upper().strip()
         )
+
+    def record_rate_limit_exceeded(self, route_type: str, client: str):
+        self.rate_limit_exceeded_total.inc(route_type=route_type, client=client)
+
+    def record_rate_limit_ban(self, route_type: str, duration_sec: int):
+        self.rate_limit_bans_total.inc(route_type=route_type, duration_sec=str(duration_sec))
+
+    def record_banned_request(self, route_type: str):
+        self.rate_limit_banned_requests_total.inc(route_type=route_type)
 
     @staticmethod
     def _normalize_path(path: str) -> str:
@@ -288,7 +311,23 @@ class MetricsCollector:
         for labels, val in self.rbac_decisions_total.get_values().items():
             lines.append(f"{self.rbac_decisions_total.name}{format_labels(labels)} {val}")
 
-        # 8. Histograms
+        # 8. Rate Limiting Metrics
+        lines.append(f"# HELP {self.rate_limit_exceeded_total.name} {self.rate_limit_exceeded_total.description}")
+        lines.append(f"# TYPE {self.rate_limit_exceeded_total.name} counter")
+        for labels, val in self.rate_limit_exceeded_total.get_values().items():
+            lines.append(f"{self.rate_limit_exceeded_total.name}{format_labels(labels)} {val}")
+
+        lines.append(f"# HELP {self.rate_limit_bans_total.name} {self.rate_limit_bans_total.description}")
+        lines.append(f"# TYPE {self.rate_limit_bans_total.name} counter")
+        for labels, val in self.rate_limit_bans_total.get_values().items():
+            lines.append(f"{self.rate_limit_bans_total.name}{format_labels(labels)} {val}")
+
+        lines.append(f"# HELP {self.rate_limit_banned_requests_total.name} {self.rate_limit_banned_requests_total.description}")
+        lines.append(f"# TYPE {self.rate_limit_banned_requests_total.name} counter")
+        for labels, val in self.rate_limit_banned_requests_total.get_values().items():
+            lines.append(f"{self.rate_limit_banned_requests_total.name}{format_labels(labels)} {val}")
+
+        # 9. Histograms
         for hist in [self.http_request_duration_seconds, self.adk_agent_duration_seconds, self.vector_search_duration_seconds, self.llm_duration_seconds]:
             data = hist.get_data()
             lines.append(f"# HELP {hist.name} {hist.description}")
@@ -363,6 +402,11 @@ class MetricsCollector:
             },
             "llm": {
                 "total_calls": int(self.llm_calls_total.total()),
+            },
+            "rate_limiting": {
+                "exceeded_total": int(self.rate_limit_exceeded_total.total()),
+                "bans_total": int(self.rate_limit_bans_total.total()),
+                "banned_requests_blocked": int(self.rate_limit_banned_requests_total.total()),
             }
         }
 

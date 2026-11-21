@@ -19,6 +19,8 @@ from app.api.v1.endpoints.vectors import router as root_vectors_router
 from app.api.v1.endpoints.health import router as root_health_router
 from app.api.v1.endpoints.documents import router as root_documents_router
 from app.api.v1.endpoints.observability import router as root_observability_router
+from app.api.v1.endpoints.rate_limit import router as root_rate_limit_router
+from app.middleware.rate_limit_middleware import RateLimitMiddleware
 from app.observability.middleware import ObservabilityMiddleware
 from app.observability.logger import obs_logger
 
@@ -101,6 +103,9 @@ def create_application() -> FastAPI:
     # Observability: Distributed Tracing, Prometheus Metrics & Contextual Logging
     app.add_middleware(ObservabilityMiddleware)
 
+    # Redis Rate Limiting & Denial of Service Protection
+    app.add_middleware(RateLimitMiddleware)
+
     # 1. Mount API v1 router with /api/v1 prefix
     app.include_router(api_v1_router, prefix=settings.API_V1_STR)
 
@@ -112,6 +117,7 @@ def create_application() -> FastAPI:
     app.include_router(root_documents_router, prefix="/documents")
     app.include_router(root_health_router)
     app.include_router(root_observability_router)
+    app.include_router(root_rate_limit_router)
 
     # Root redirect to Swagger UI
     @app.get("/", include_in_schema=False)

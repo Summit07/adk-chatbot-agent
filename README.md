@@ -19,6 +19,7 @@ An enterprise-grade, end-to-end AI assistant platform featuring **Multi-Agent Or
 - [Role-Based Access Control (RBAC) Matrix](#-role-based-access-control-rbac-matrix)
 - [3-Way Switchable Vector Databases](#-3-way-switchable-vector-databases)
 - [Dual LLM Engine: Google Gemini & Groq LLaMA-3](#-dual-llm-engine-google-gemini--groq-llama-3)
+- [Redis Rate Limiting & Denial of Service Protection](#-redis-rate-limiting--denial-of-service-protection)
 - [Enterprise Observability: Logging, Metrics & Tracing](#-enterprise-observability-logging-metrics--tracing)
 - [Local Setup & Getting Started](#-local-setup--getting-started)
 - [Interactive Swagger UI & API Endpoints](#-interactive-swagger-ui--api-endpoints)
@@ -468,6 +469,53 @@ flowchart LR
 
 ---
 
+## 🛡️ Redis Rate Limiting & Denial of Service Protection
+
+The platform features an enterprise **Redis Rate Limiting and Automated IP Banning Middleware** (`RateLimitMiddleware`) with sub-millisecond Sliding Window tracking via Redis Sorted Sets (`ZSET`) and a thread-safe in-memory fallback:
+
+### 1. Rate Limiting Rules & Ban Policies
+
+| Route Scope | Target Endpoints | Rate Limit Threshold | Penalty Action | Ban Duration | HTTP Response |
+|---|---|---|---|---|---|
+| **Authentication Routes** | `/login`, `/register`, `/logout`, `/me`, `/get_user_status`, `/protected`, `/users` | **3 req / sec** | **Immediate 1-Hour Ban** | **3,600 seconds** (1 hour) | `429 Too Many Requests` + `Retry-After: 3600` |
+| **General Routes** | `/rag_chat`, `/history`, `/documents`, `/build_vectors`, `/info`, etc. | **5 req / sec** (Burst) & **250 req / min** (Sustained) | **Immediate 30-Min Ban** | **1,800 seconds** (30 mins) | `429 Too Many Requests` + `Retry-After: 1800` |
+
+### 2. High-Performance Sliding Window Architecture
+
+```mermaid
+flowchart TD
+    Req(["Incoming Request from IP"]) --> MW["RateLimitMiddleware"]
+    MW --> RouteCheck{"Is Auth Route or General Route?"}
+    
+    RouteCheck --> |"Auth Route"| CheckAuthBan{"Is IP in ban:auth:{ip}?"}
+    CheckAuthBan --> |"Yes (Banned)"| BlockAuth["429 Too Many Requests (Retry-After: remaining TTL)"]
+    CheckAuthBan --> |"No"| SlidingAuth["Sliding 1.0s Window (ZSET rate:auth:{ip})"]
+    SlidingAuth --> OverAuth{"Requests in last 1.0s > 3?"}
+    OverAuth --> |"Yes"| BanAuth["Set ban:auth:{ip} TTL=3600s (1 Hour Ban) --> 429 Error"]
+    OverAuth --> |"No"| AllowAuth["Process Auth Request (Headers: X-RateLimit-Remaining)"]
+    
+    RouteCheck --> |"General Route"| CheckGenBan{"Is IP in ban:general:{ip}?"}
+    CheckGenBan --> |"Yes (Banned)"| BlockGen["429 Too Many Requests (Retry-After: remaining TTL)"]
+    CheckGenBan --> |"No"| SlidingBurst["Check 1.0s Burst (> 5 req/s) & 60.0s Sustained (> 250 req/m)"]
+    SlidingBurst --> OverGen{"Exceeded 5/sec or 250/min?"}
+    OverGen --> |"Yes"| BanGen["Set ban:general:{ip} TTL=1800s (30 Min Ban) --> 429 Error"]
+    OverGen --> |"No"| AllowGen["Process General Request (Headers: X-RateLimit-Remaining)"]
+```
+
+### 3. Key Technical Capabilities
+- **Exact Sliding Window Tracking**: Avoids the "boundary burst" loophole of integer-second counters by maintaining high-precision epoch timestamps in Redis Sorted Sets (`ZSET`).
+- **Resilient In-Memory Fallback**: If Redis is offline or undergoing maintenance, the service seamlessly falls back to a thread-safe in-memory store without failing incoming user requests.
+- **RFC-Standard HTTP Headers**: Injects `Retry-After`, `X-RateLimit-Limit`, `X-RateLimit-Remaining`, and `X-RateLimit-Banned` on every request.
+- **Prometheus Telemetry**: Emits `rate_limit_exceeded_total`, `rate_limit_bans_total`, and `rate_limit_banned_requests_total` directly into Prometheus `/metrics`.
+- **Administrative Management Endpoints**:
+  - `GET /rate_limit/status`: View active IP bans, remaining TTLs, rules, and backend storage mode.
+  - `POST /rate_limit/unban`: Unban an IP address on demand (`{"ip": "192.168.1.101"}`).
+  - `POST /rate_limit/reset`: Clear all window counters and bans for testing.
+
+---
+
+---
+
 ## 📊 Enterprise Observability: Logging, Metrics & Tracing
 
 The platform implements the **Three Pillars of Observability** designed for mission-critical enterprise AI deployments:
@@ -648,6 +696,13 @@ All endpoints are available both under `/api/v1/...` and directly at root `/...`
 | `POST` | `/documents/upload` | Upload & index file (`.md`, `.txt`, `.csv`) into role KB | Form: `file`, `role`, `auto_index` (Bearer Auth) |
 | `GET` | `/documents` | List uploaded documents filtered by role | Query: `role` (optional, Bearer Auth) |
 | `DELETE` | `/documents/{role}/{filename}` | Delete document and re-index role vectors | Path: `role`, `filename` (Bearer Auth) |
+
+### 🛡️ Rate Limiting & Protection
+| Method | Endpoint | Description | Request Body / Params |
+|---|---|---|---|
+| `GET` | `/rate_limit/status` | View Redis rate limiting status, rules, and active IP bans | None |
+| `POST` | `/rate_limit/unban` | Manually unban an IP address | `{"ip": "192.168.1.101"}` |
+| `POST` | `/rate_limit/reset` | Clear all active rate limit window counters and bans | None |
 
 ### 🏥 Health & System Diagnostics
 | Method | Endpoint | Description |

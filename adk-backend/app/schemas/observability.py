@@ -40,6 +40,12 @@ class LLMMetricsSchema(BaseModel):
     total_calls: int
 
 
+class RateLimitingMetricsSchema(BaseModel):
+    exceeded_total: int = 0
+    bans_total: int = 0
+    banned_requests_blocked: int = 0
+
+
 class ObservabilitySummaryResponse(BaseModel):
     system: SystemTelemetrySchema
     http: HttpMetricsSchema
@@ -47,6 +53,7 @@ class ObservabilitySummaryResponse(BaseModel):
     rbac: RBACMetricsSchema
     vector_searches: VectorMetricsSchema
     llm: LLMMetricsSchema
+    rate_limiting: Optional[RateLimitingMetricsSchema] = None
 
 
 class SpanNodeSchema(BaseModel):

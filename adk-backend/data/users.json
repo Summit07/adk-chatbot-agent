@@ -4,7 +4,7 @@
         "username": "admin",
         "password": "$2b$12$QlIJjNeBiKvT2wVHHkT0jukM2L.rqhmHcBFOFM/QbzzaYbM0pEo1.",
         "role": "c-suite",
-        "logged_in": false,
+        "logged_in": true,
         "created_at": "2026-11-19T12:41:09.684332"
     },
     "baee63d0-47af-40e0-b21c-c464147e810a": {
